@@ -1,0 +1,25 @@
+2026-12-20T13:42:06+08:00 训练开始 {"stage": "date_replay", "trainable": 720896, "examples": 1500, "steps": 375, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 62, "sequence_length": 68}
+2026-12-20T13:42:11+08:00 训练进度 {"stage": "date_replay", "step": 1, "mean_loss": 0.317191, "seconds": 5.56, "mlx_peak_gb": 1.394}
+2026-12-20T13:42:17+08:00 训练进度 {"stage": "date_replay", "step": 25, "mean_loss": 0.048291, "seconds": 10.83, "mlx_peak_gb": 1.551}
+2026-12-20T13:42:22+08:00 训练进度 {"stage": "date_replay", "step": 50, "mean_loss": 0.009835, "seconds": 16.19, "mlx_peak_gb": 1.551}
+2026-12-20T13:42:28+08:00 训练进度 {"stage": "date_replay", "step": 75, "mean_loss": 0.01813, "seconds": 21.65, "mlx_peak_gb": 1.551}
+2026-12-20T13:42:33+08:00 训练进度 {"stage": "date_replay", "step": 100, "mean_loss": 0.005773, "seconds": 27.2, "mlx_peak_gb": 1.551}
+2026-12-20T13:42:39+08:00 训练进度 {"stage": "date_replay", "step": 125, "mean_loss": 0.006419, "seconds": 32.77, "mlx_peak_gb": 1.551}
+2026-12-20T13:42:44+08:00 训练进度 {"stage": "date_replay", "step": 150, "mean_loss": 0.006649, "seconds": 38.32, "mlx_peak_gb": 1.551}
+2026-12-20T13:42:50+08:00 训练进度 {"stage": "date_replay", "step": 175, "mean_loss": 0.001496, "seconds": 43.9, "mlx_peak_gb": 1.551}
+2026-12-20T13:42:55+08:00 训练进度 {"stage": "date_replay", "step": 200, "mean_loss": 0.004274, "seconds": 49.49, "mlx_peak_gb": 1.551}
+2026-12-20T13:43:02+08:00 训练进度 {"stage": "date_replay", "step": 225, "mean_loss": 0.003022, "seconds": 56.24, "mlx_peak_gb": 1.551}
+2026-12-20T13:43:10+08:00 训练进度 {"stage": "date_replay", "step": 250, "mean_loss": 0.007992, "seconds": 63.87, "mlx_peak_gb": 1.551}
+2026-12-20T13:43:17+08:00 训练进度 {"stage": "date_replay", "step": 275, "mean_loss": 0.003779, "seconds": 70.67, "mlx_peak_gb": 1.551}
+2026-12-20T13:43:22+08:00 训练进度 {"stage": "date_replay", "step": 300, "mean_loss": 0.003311, "seconds": 76.38, "mlx_peak_gb": 1.551}
+2026-12-20T13:43:28+08:00 训练进度 {"stage": "date_replay", "step": 325, "mean_loss": 0.00126, "seconds": 81.93, "mlx_peak_gb": 1.551}
+2026-12-20T13:43:33+08:00 训练进度 {"stage": "date_replay", "step": 350, "mean_loss": 0.000709, "seconds": 87.42, "mlx_peak_gb": 1.551}
+2026-12-20T13:43:39+08:00 训练进度 {"stage": "date_replay", "step": 375, "mean_loss": 0.003077, "seconds": 92.91, "mlx_peak_gb": 1.551}
+2026-12-20T13:43:44+08:00 评测 {"stage": "date_replay", "split": "valid", "task": "date", "correct": 100, "total": 100, "accuracy": 100.0, "seconds": 4.53}
+2026-12-20T13:44:06+08:00 评测 {"stage": "date_replay", "split": "test", "task": "date", "correct": 600, "total": 600, "accuracy": 100.0, "seconds": 22.45}
+2026-12-20T13:44:39+08:00 评测 {"stage": "date_replay", "split": "test", "task": "t3", "correct": 600, "total": 600, "accuracy": 100.0, "seconds": 32.8}
+2026-12-20T13:45:07+08:00 评测 {"stage": "date_replay", "split": "test", "task": "t4", "correct": 565, "total": 600, "accuracy": 94.16666666666667, "seconds": 28.27}
+2026-12-20T13:45:23+08:00 评测 {"stage": "date_replay", "split": "test", "task": "t5", "correct": 551, "total": 600, "accuracy": 91.83333333333333, "seconds": 15.39}
+2026-12-20T13:45:51+08:00 评测 {"stage": "date_replay", "split": "test", "task": "t3n", "correct": 600, "total": 600, "accuracy": 100.0, "seconds": 28.74}
+2026-12-20T13:46:20+08:00 评测 {"stage": "date_replay", "split": "test", "task": "t4n", "correct": 562, "total": 600, "accuracy": 93.66666666666667, "seconds": 28.5}
+2026-12-20T13:46:36+08:00 评测 {"stage": "date_replay", "split": "test", "task": "t5n", "correct": 554, "total": 600, "accuracy": 92.33333333333333, "seconds": 15.81}

@@ -1,0 +1,459 @@
+2026-12-20T13:56:01+08:00 训练开始 {"stage": "control", "trainable": 720896, "examples": 1200, "steps": 300, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 62, "sequence_length": 68}
+2026-12-20T13:56:01+08:00 训练进度 {"stage": "control", "step": 1, "mean_loss": 0.31564, "seconds": 0.22, "mlx_peak_gb": 1.522}
+2026-12-20T13:56:05+08:00 训练进度 {"stage": "control", "step": 25, "mean_loss": 0.047262, "seconds": 3.93, "mlx_peak_gb": 1.551}
+2026-12-20T13:56:09+08:00 训练进度 {"stage": "control", "step": 50, "mean_loss": 0.014713, "seconds": 7.8, "mlx_peak_gb": 1.551}
+2026-12-20T13:56:13+08:00 训练进度 {"stage": "control", "step": 75, "mean_loss": 0.00296, "seconds": 11.66, "mlx_peak_gb": 1.551}
+2026-12-20T13:56:16+08:00 训练进度 {"stage": "control", "step": 100, "mean_loss": 0.004377, "seconds": 15.52, "mlx_peak_gb": 1.551}
+2026-12-20T13:56:20+08:00 训练进度 {"stage": "control", "step": 125, "mean_loss": 0.001499, "seconds": 19.4, "mlx_peak_gb": 1.551}
+2026-12-20T13:56:24+08:00 训练进度 {"stage": "control", "step": 150, "mean_loss": 0.007891, "seconds": 23.27, "mlx_peak_gb": 1.551}
+2026-12-20T13:56:28+08:00 训练进度 {"stage": "control", "step": 175, "mean_loss": 0.004022, "seconds": 27.14, "mlx_peak_gb": 1.551}
+2026-12-20T13:56:32+08:00 训练进度 {"stage": "control", "step": 200, "mean_loss": 0.00093, "seconds": 31.02, "mlx_peak_gb": 1.551}
+2026-12-20T13:56:36+08:00 训练进度 {"stage": "control", "step": 225, "mean_loss": 0.005149, "seconds": 34.9, "mlx_peak_gb": 1.551}
+2026-12-20T13:56:40+08:00 训练进度 {"stage": "control", "step": 250, "mean_loss": 0.017015, "seconds": 38.78, "mlx_peak_gb": 1.551}
+2026-12-20T13:56:44+08:00 训练进度 {"stage": "control", "step": 275, "mean_loss": 0.00401, "seconds": 42.65, "mlx_peak_gb": 1.551}
+2026-12-20T13:56:47+08:00 训练进度 {"stage": "control", "step": 300, "mean_loss": 0.001975, "seconds": 46.52, "mlx_peak_gb": 1.551}
+2026-12-20T13:57:03+08:00 评测 {"stage": "control", "split": "control", "task": "date", "correct": 600, "total": 600, "accuracy": 100.0, "seconds": 14.89}
+2026-12-20T13:57:18+08:00 评测 {"stage": "control", "split": "control", "task": "t3", "correct": 599, "total": 600, "accuracy": 99.83333333333333, "seconds": 14.92}
+2026-12-20T13:57:33+08:00 评测 {"stage": "control", "split": "control", "task": "t4", "correct": 545, "total": 600, "accuracy": 90.83333333333333, "seconds": 14.93}
+2026-12-20T13:57:44+08:00 评测 {"stage": "control", "split": "control", "task": "t5", "correct": 537, "total": 600, "accuracy": 89.5, "seconds": 11.46}
+2026-12-20T13:57:44+08:00 阶段开始 {"label": "shared_t3"}
+2026-12-20T13:57:45+08:00 训练开始 {"stage": "shared_t3", "trainable": 720896, "examples": 1200, "steps": 300, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 310, "sequence_length": 56}
+2026-12-20T13:57:45+08:00 训练进度 {"stage": "shared_t3", "step": 1, "mean_loss": 1.412964, "seconds": 0.15, "mlx_peak_gb": 1.782}
+2026-12-20T13:57:48+08:00 训练进度 {"stage": "shared_t3", "step": 25, "mean_loss": 0.02305, "seconds": 3.16, "mlx_peak_gb": 1.782}
+2026-12-20T13:57:51+08:00 训练进度 {"stage": "shared_t3", "step": 50, "mean_loss": 0.00016, "seconds": 6.29, "mlx_peak_gb": 1.782}
+2026-12-20T13:57:54+08:00 训练进度 {"stage": "shared_t3", "step": 75, "mean_loss": 9.1e-05, "seconds": 9.41, "mlx_peak_gb": 1.782}
+2026-12-20T13:57:57+08:00 训练进度 {"stage": "shared_t3", "step": 100, "mean_loss": 6.5e-05, "seconds": 12.52, "mlx_peak_gb": 1.782}
+2026-12-20T13:58:00+08:00 训练进度 {"stage": "shared_t3", "step": 125, "mean_loss": 5.1e-05, "seconds": 15.65, "mlx_peak_gb": 1.782}
+2026-12-20T13:58:04+08:00 训练进度 {"stage": "shared_t3", "step": 150, "mean_loss": 4.2e-05, "seconds": 18.75, "mlx_peak_gb": 1.782}
+2026-12-20T13:58:07+08:00 训练进度 {"stage": "shared_t3", "step": 175, "mean_loss": 3.7e-05, "seconds": 21.86, "mlx_peak_gb": 1.782}
+2026-12-20T13:58:10+08:00 训练进度 {"stage": "shared_t3", "step": 200, "mean_loss": 3.3e-05, "seconds": 24.93, "mlx_peak_gb": 1.782}
+2026-12-20T13:58:13+08:00 训练进度 {"stage": "shared_t3", "step": 225, "mean_loss": 3.1e-05, "seconds": 28.04, "mlx_peak_gb": 1.782}
+2026-12-20T13:58:16+08:00 训练进度 {"stage": "shared_t3", "step": 250, "mean_loss": 2.9e-05, "seconds": 31.17, "mlx_peak_gb": 1.782}
+2026-12-20T13:58:19+08:00 训练进度 {"stage": "shared_t3", "step": 275, "mean_loss": 2.4e-05, "seconds": 34.28, "mlx_peak_gb": 1.782}
+2026-12-20T13:58:22+08:00 训练进度 {"stage": "shared_t3", "step": 300, "mean_loss": 2.3e-05, "seconds": 37.39, "mlx_peak_gb": 1.782}
+2026-12-20T13:58:27+08:00 评测 {"stage": "shared_t3", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.78}
+2026-12-20T13:58:28+08:00 阶段开始 {"label": "er_t4"}
+2026-12-20T13:58:28+08:00 训练开始 {"stage": "er_t4", "trainable": 720896, "examples": 1200, "steps": 300, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 311, "sequence_length": 66}
+2026-12-20T13:58:28+08:00 训练进度 {"stage": "er_t4", "step": 1, "mean_loss": 0.706069, "seconds": 0.18, "mlx_peak_gb": 1.782}
+2026-12-20T13:58:32+08:00 训练进度 {"stage": "er_t4", "step": 25, "mean_loss": 0.208218, "seconds": 3.85, "mlx_peak_gb": 1.782}
+2026-12-20T13:58:36+08:00 训练进度 {"stage": "er_t4", "step": 50, "mean_loss": 0.095697, "seconds": 7.66, "mlx_peak_gb": 1.782}
+2026-12-20T13:58:39+08:00 训练进度 {"stage": "er_t4", "step": 75, "mean_loss": 0.091152, "seconds": 11.46, "mlx_peak_gb": 1.782}
+2026-12-20T13:58:43+08:00 训练进度 {"stage": "er_t4", "step": 100, "mean_loss": 0.091814, "seconds": 15.25, "mlx_peak_gb": 1.782}
+2026-12-20T13:58:47+08:00 训练进度 {"stage": "er_t4", "step": 125, "mean_loss": 0.067686, "seconds": 19.05, "mlx_peak_gb": 1.782}
+2026-12-20T13:58:51+08:00 训练进度 {"stage": "er_t4", "step": 150, "mean_loss": 0.049473, "seconds": 22.87, "mlx_peak_gb": 1.782}
+2026-12-20T13:58:55+08:00 训练进度 {"stage": "er_t4", "step": 175, "mean_loss": 0.074187, "seconds": 26.66, "mlx_peak_gb": 1.782}
+2026-12-20T13:58:58+08:00 训练进度 {"stage": "er_t4", "step": 200, "mean_loss": 0.074634, "seconds": 30.46, "mlx_peak_gb": 1.782}
+2026-12-20T13:59:02+08:00 训练进度 {"stage": "er_t4", "step": 225, "mean_loss": 0.031152, "seconds": 34.26, "mlx_peak_gb": 1.782}
+2026-12-20T13:59:06+08:00 训练进度 {"stage": "er_t4", "step": 250, "mean_loss": 0.027293, "seconds": 38.04, "mlx_peak_gb": 1.782}
+2026-12-20T13:59:10+08:00 训练进度 {"stage": "er_t4", "step": 275, "mean_loss": 0.036661, "seconds": 41.85, "mlx_peak_gb": 1.782}
+2026-12-20T13:59:14+08:00 训练进度 {"stage": "er_t4", "step": 300, "mean_loss": 0.023707, "seconds": 45.65, "mlx_peak_gb": 1.782}
+2026-12-20T13:59:19+08:00 评测 {"stage": "er_t4", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.79}
+2026-12-20T13:59:24+08:00 评测 {"stage": "er_t4", "split": "test", "task": "t4", "correct": 184, "total": 200, "accuracy": 92.0, "seconds": 4.87}
+2026-12-20T13:59:24+08:00 阶段开始 {"label": "ties_t4"}
+2026-12-20T13:59:24+08:00 训练开始 {"stage": "ties_t4", "trainable": 720896, "examples": 960, "steps": 240, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 311, "sequence_length": 66}
+2026-12-20T13:59:24+08:00 训练进度 {"stage": "ties_t4", "step": 1, "mean_loss": 0.401532, "seconds": 0.18, "mlx_peak_gb": 1.782}
+2026-12-20T13:59:28+08:00 训练进度 {"stage": "ties_t4", "step": 25, "mean_loss": 0.249088, "seconds": 3.84, "mlx_peak_gb": 1.782}
+2026-12-20T13:59:32+08:00 训练进度 {"stage": "ties_t4", "step": 50, "mean_loss": 0.149382, "seconds": 7.64, "mlx_peak_gb": 1.782}
+2026-12-20T13:59:36+08:00 训练进度 {"stage": "ties_t4", "step": 75, "mean_loss": 0.121508, "seconds": 11.44, "mlx_peak_gb": 1.782}
+2026-12-20T13:59:39+08:00 训练进度 {"stage": "ties_t4", "step": 100, "mean_loss": 0.085205, "seconds": 15.21, "mlx_peak_gb": 1.782}
+2026-12-20T13:59:43+08:00 训练进度 {"stage": "ties_t4", "step": 125, "mean_loss": 0.082474, "seconds": 19.01, "mlx_peak_gb": 1.782}
+2026-12-20T13:59:47+08:00 训练进度 {"stage": "ties_t4", "step": 150, "mean_loss": 0.047244, "seconds": 22.82, "mlx_peak_gb": 1.782}
+2026-12-20T13:59:51+08:00 训练进度 {"stage": "ties_t4", "step": 175, "mean_loss": 0.046567, "seconds": 26.62, "mlx_peak_gb": 1.782}
+2026-12-20T13:59:55+08:00 训练进度 {"stage": "ties_t4", "step": 200, "mean_loss": 0.053089, "seconds": 30.42, "mlx_peak_gb": 1.782}
+2026-12-20T13:59:58+08:00 训练进度 {"stage": "ties_t4", "step": 225, "mean_loss": 0.034837, "seconds": 34.21, "mlx_peak_gb": 1.782}
+2026-12-20T14:00:01+08:00 训练进度 {"stage": "ties_t4", "step": 240, "mean_loss": 0.046073, "seconds": 36.5, "mlx_peak_gb": 1.782}
+2026-12-20T14:00:02+08:00 训练开始 {"stage": "repair_t4", "trainable": 720896, "examples": 240, "steps": 60, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 411, "sequence_length": 56}
+2026-12-20T14:00:02+08:00 训练进度 {"stage": "repair_t4", "step": 1, "mean_loss": 9.9e-05, "seconds": 0.15, "mlx_peak_gb": 1.782}
+2026-12-20T14:00:05+08:00 训练进度 {"stage": "repair_t4", "step": 25, "mean_loss": 5e-06, "seconds": 3.13, "mlx_peak_gb": 1.782}
+2026-12-20T14:00:08+08:00 训练进度 {"stage": "repair_t4", "step": 50, "mean_loss": 1e-06, "seconds": 6.26, "mlx_peak_gb": 1.782}
+2026-12-20T14:00:09+08:00 训练进度 {"stage": "repair_t4", "step": 60, "mean_loss": 0.0, "seconds": 7.51, "mlx_peak_gb": 1.782}
+2026-12-20T14:00:14+08:00 评测 {"stage": "ties_t4", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.78}
+2026-12-20T14:00:19+08:00 评测 {"stage": "ties_t4", "split": "test", "task": "t4", "correct": 180, "total": 200, "accuracy": 90.0, "seconds": 4.91}
+2026-12-20T14:00:19+08:00 阶段开始 {"label": "er_t5"}
+2026-12-20T14:00:20+08:00 训练开始 {"stage": "er_t5", "trainable": 720896, "examples": 1200, "steps": 300, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 312, "sequence_length": 66}
+2026-12-20T14:00:20+08:00 训练进度 {"stage": "er_t5", "step": 1, "mean_loss": 0.256024, "seconds": 0.19, "mlx_peak_gb": 1.782}
+2026-12-20T14:00:23+08:00 训练进度 {"stage": "er_t5", "step": 25, "mean_loss": 0.272801, "seconds": 3.88, "mlx_peak_gb": 1.782}
+2026-12-20T14:00:27+08:00 训练进度 {"stage": "er_t5", "step": 50, "mean_loss": 0.176801, "seconds": 7.69, "mlx_peak_gb": 1.782}
+2026-12-20T14:00:31+08:00 训练进度 {"stage": "er_t5", "step": 75, "mean_loss": 0.165149, "seconds": 11.49, "mlx_peak_gb": 1.782}
+2026-12-20T14:00:35+08:00 训练进度 {"stage": "er_t5", "step": 100, "mean_loss": 0.129683, "seconds": 15.29, "mlx_peak_gb": 1.782}
+2026-12-20T14:00:39+08:00 训练进度 {"stage": "er_t5", "step": 125, "mean_loss": 0.140705, "seconds": 19.07, "mlx_peak_gb": 1.782}
+2026-12-20T14:00:42+08:00 训练进度 {"stage": "er_t5", "step": 150, "mean_loss": 0.12359, "seconds": 22.84, "mlx_peak_gb": 1.782}
+2026-12-20T14:00:46+08:00 训练进度 {"stage": "er_t5", "step": 175, "mean_loss": 0.106275, "seconds": 26.65, "mlx_peak_gb": 1.782}
+2026-12-20T14:00:50+08:00 训练进度 {"stage": "er_t5", "step": 200, "mean_loss": 0.153185, "seconds": 30.46, "mlx_peak_gb": 1.782}
+2026-12-20T14:00:54+08:00 训练进度 {"stage": "er_t5", "step": 225, "mean_loss": 0.114365, "seconds": 34.25, "mlx_peak_gb": 1.782}
+2026-12-20T14:00:58+08:00 训练进度 {"stage": "er_t5", "step": 250, "mean_loss": 0.094767, "seconds": 38.05, "mlx_peak_gb": 1.782}
+2026-12-20T14:01:01+08:00 训练进度 {"stage": "er_t5", "step": 275, "mean_loss": 0.072004, "seconds": 41.85, "mlx_peak_gb": 1.782}
+2026-12-20T14:01:05+08:00 训练进度 {"stage": "er_t5", "step": 300, "mean_loss": 0.106875, "seconds": 45.65, "mlx_peak_gb": 1.782}
+2026-12-20T14:01:10+08:00 评测 {"stage": "er_t5", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.76}
+2026-12-20T14:01:15+08:00 评测 {"stage": "er_t5", "split": "test", "task": "t4", "correct": 193, "total": 200, "accuracy": 96.5, "seconds": 4.83}
+2026-12-20T14:01:19+08:00 评测 {"stage": "er_t5", "split": "test", "task": "t5", "correct": 169, "total": 200, "accuracy": 84.5, "seconds": 3.65}
+2026-12-20T14:01:19+08:00 阶段开始 {"label": "ties_t5"}
+2026-12-20T14:01:19+08:00 训练开始 {"stage": "ties_t5", "trainable": 720896, "examples": 960, "steps": 240, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 312, "sequence_length": 63}
+2026-12-20T14:01:19+08:00 训练进度 {"stage": "ties_t5", "step": 1, "mean_loss": 0.550538, "seconds": 0.17, "mlx_peak_gb": 1.782}
+2026-12-20T14:01:23+08:00 训练进度 {"stage": "ties_t5", "step": 25, "mean_loss": 0.318586, "seconds": 3.27, "mlx_peak_gb": 1.782}
+2026-12-20T14:01:26+08:00 训练进度 {"stage": "ties_t5", "step": 50, "mean_loss": 0.25664, "seconds": 6.48, "mlx_peak_gb": 1.782}
+2026-12-20T14:01:29+08:00 训练进度 {"stage": "ties_t5", "step": 75, "mean_loss": 0.244246, "seconds": 9.68, "mlx_peak_gb": 1.782}
+2026-12-20T14:01:32+08:00 训练进度 {"stage": "ties_t5", "step": 100, "mean_loss": 0.191047, "seconds": 12.88, "mlx_peak_gb": 1.782}
+2026-12-20T14:01:35+08:00 训练进度 {"stage": "ties_t5", "step": 125, "mean_loss": 0.115151, "seconds": 16.09, "mlx_peak_gb": 1.782}
+2026-12-20T14:01:39+08:00 训练进度 {"stage": "ties_t5", "step": 150, "mean_loss": 0.186242, "seconds": 19.3, "mlx_peak_gb": 1.782}
+2026-12-20T14:01:42+08:00 训练进度 {"stage": "ties_t5", "step": 175, "mean_loss": 0.13348, "seconds": 22.52, "mlx_peak_gb": 1.782}
+2026-12-20T14:01:45+08:00 训练进度 {"stage": "ties_t5", "step": 200, "mean_loss": 0.132353, "seconds": 25.73, "mlx_peak_gb": 1.782}
+2026-12-20T14:01:48+08:00 训练进度 {"stage": "ties_t5", "step": 225, "mean_loss": 0.162682, "seconds": 28.93, "mlx_peak_gb": 1.782}
+2026-12-20T14:01:50+08:00 训练进度 {"stage": "ties_t5", "step": 240, "mean_loss": 0.129881, "seconds": 30.86, "mlx_peak_gb": 1.782}
+2026-12-20T14:01:52+08:00 训练开始 {"stage": "repair_t5", "trainable": 720896, "examples": 240, "steps": 60, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 412, "sequence_length": 66}
+2026-12-20T14:01:52+08:00 训练进度 {"stage": "repair_t5", "step": 1, "mean_loss": 0.026138, "seconds": 0.19, "mlx_peak_gb": 1.782}
+2026-12-20T14:01:55+08:00 训练进度 {"stage": "repair_t5", "step": 25, "mean_loss": 0.036528, "seconds": 3.84, "mlx_peak_gb": 1.782}
+2026-12-20T14:01:59+08:00 训练进度 {"stage": "repair_t5", "step": 50, "mean_loss": 0.009722, "seconds": 7.66, "mlx_peak_gb": 1.782}
+2026-12-20T14:02:01+08:00 训练进度 {"stage": "repair_t5", "step": 60, "mean_loss": 0.00511, "seconds": 9.19, "mlx_peak_gb": 1.782}
+2026-12-20T14:02:06+08:00 评测 {"stage": "ties_t5", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.77}
+2026-12-20T14:02:10+08:00 评测 {"stage": "ties_t5", "split": "test", "task": "t4", "correct": 183, "total": 200, "accuracy": 91.5, "seconds": 4.85}
+2026-12-20T14:02:14+08:00 评测 {"stage": "ties_t5", "split": "test", "task": "t5", "correct": 174, "total": 200, "accuracy": 87.0, "seconds": 3.64}
+2026-12-20T14:02:14+08:00 阶段开始 {"label": "er_t6"}
+2026-12-20T14:02:15+08:00 训练开始 {"stage": "er_t6", "trainable": 720896, "examples": 1200, "steps": 300, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 313, "sequence_length": 68}
+2026-12-20T14:02:15+08:00 训练进度 {"stage": "er_t6", "step": 1, "mean_loss": 0.751063, "seconds": 0.18, "mlx_peak_gb": 1.782}
+2026-12-20T14:02:18+08:00 训练进度 {"stage": "er_t6", "step": 25, "mean_loss": 0.086341, "seconds": 3.93, "mlx_peak_gb": 1.782}
+2026-12-20T14:02:22+08:00 训练进度 {"stage": "er_t6", "step": 50, "mean_loss": 0.008254, "seconds": 7.83, "mlx_peak_gb": 1.782}
+2026-12-20T14:02:26+08:00 训练进度 {"stage": "er_t6", "step": 75, "mean_loss": 0.006513, "seconds": 11.72, "mlx_peak_gb": 1.782}
+2026-12-20T14:02:30+08:00 训练进度 {"stage": "er_t6", "step": 100, "mean_loss": 0.001746, "seconds": 15.62, "mlx_peak_gb": 1.782}
+2026-12-20T14:02:34+08:00 训练进度 {"stage": "er_t6", "step": 125, "mean_loss": 0.003158, "seconds": 19.51, "mlx_peak_gb": 1.782}
+2026-12-20T14:02:38+08:00 训练进度 {"stage": "er_t6", "step": 150, "mean_loss": 0.002575, "seconds": 23.38, "mlx_peak_gb": 1.782}
+2026-12-20T14:02:42+08:00 训练进度 {"stage": "er_t6", "step": 175, "mean_loss": 0.008843, "seconds": 27.28, "mlx_peak_gb": 1.782}
+2026-12-20T14:02:46+08:00 训练进度 {"stage": "er_t6", "step": 200, "mean_loss": 0.00049, "seconds": 31.16, "mlx_peak_gb": 1.782}
+2026-12-20T14:02:50+08:00 训练进度 {"stage": "er_t6", "step": 225, "mean_loss": 0.002172, "seconds": 35.03, "mlx_peak_gb": 1.782}
+2026-12-20T14:02:53+08:00 训练进度 {"stage": "er_t6", "step": 250, "mean_loss": 0.004527, "seconds": 38.9, "mlx_peak_gb": 1.782}
+2026-12-20T14:02:57+08:00 训练进度 {"stage": "er_t6", "step": 275, "mean_loss": 0.001126, "seconds": 42.8, "mlx_peak_gb": 1.782}
+2026-12-20T14:03:01+08:00 训练进度 {"stage": "er_t6", "step": 300, "mean_loss": 0.001759, "seconds": 46.69, "mlx_peak_gb": 1.782}
+2026-12-20T14:03:06+08:00 评测 {"stage": "er_t6", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.77}
+2026-12-20T14:03:11+08:00 评测 {"stage": "er_t6", "split": "test", "task": "t4", "correct": 193, "total": 200, "accuracy": 96.5, "seconds": 4.84}
+2026-12-20T14:03:15+08:00 评测 {"stage": "er_t6", "split": "test", "task": "t5", "correct": 169, "total": 200, "accuracy": 84.5, "seconds": 3.64}
+2026-12-20T14:03:20+08:00 评测 {"stage": "er_t6", "split": "test", "task": "t6", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 5.04}
+2026-12-20T14:03:20+08:00 阶段开始 {"label": "ties_t6"}
+2026-12-20T14:03:20+08:00 训练开始 {"stage": "ties_t6", "trainable": 720896, "examples": 960, "steps": 240, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 313, "sequence_length": 68}
+2026-12-20T14:03:21+08:00 训练进度 {"stage": "ties_t6", "step": 1, "mean_loss": 0.305065, "seconds": 0.19, "mlx_peak_gb": 1.782}
+2026-12-20T14:03:24+08:00 训练进度 {"stage": "ties_t6", "step": 25, "mean_loss": 0.05188, "seconds": 3.95, "mlx_peak_gb": 1.782}
+2026-12-20T14:03:28+08:00 训练进度 {"stage": "ties_t6", "step": 50, "mean_loss": 0.004315, "seconds": 7.84, "mlx_peak_gb": 1.782}
+2026-12-20T14:03:32+08:00 训练进度 {"stage": "ties_t6", "step": 75, "mean_loss": 0.000551, "seconds": 11.73, "mlx_peak_gb": 1.782}
+2026-12-20T14:03:36+08:00 训练进度 {"stage": "ties_t6", "step": 100, "mean_loss": 0.000117, "seconds": 15.62, "mlx_peak_gb": 1.782}
+2026-12-20T14:03:40+08:00 训练进度 {"stage": "ties_t6", "step": 125, "mean_loss": 8.6e-05, "seconds": 19.52, "mlx_peak_gb": 1.782}
+2026-12-20T14:03:44+08:00 训练进度 {"stage": "ties_t6", "step": 150, "mean_loss": 6.7e-05, "seconds": 23.42, "mlx_peak_gb": 1.782}
+2026-12-20T14:03:48+08:00 训练进度 {"stage": "ties_t6", "step": 175, "mean_loss": 4e-05, "seconds": 27.3, "mlx_peak_gb": 1.782}
+2026-12-20T14:03:52+08:00 训练进度 {"stage": "ties_t6", "step": 200, "mean_loss": 4.2e-05, "seconds": 31.19, "mlx_peak_gb": 1.782}
+2026-12-20T14:03:55+08:00 训练进度 {"stage": "ties_t6", "step": 225, "mean_loss": 3.4e-05, "seconds": 35.1, "mlx_peak_gb": 1.782}
+2026-12-20T14:03:58+08:00 训练进度 {"stage": "ties_t6", "step": 240, "mean_loss": 3.3e-05, "seconds": 37.43, "mlx_peak_gb": 1.782}
+2026-12-20T14:04:00+08:00 训练开始 {"stage": "repair_t6", "trainable": 720896, "examples": 240, "steps": 60, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 413, "sequence_length": 66}
+2026-12-20T14:04:00+08:00 训练进度 {"stage": "repair_t6", "step": 1, "mean_loss": 0.176767, "seconds": 0.18, "mlx_peak_gb": 1.782}
+2026-12-20T14:04:03+08:00 训练进度 {"stage": "repair_t6", "step": 25, "mean_loss": 0.0949, "seconds": 3.84, "mlx_peak_gb": 1.782}
+2026-12-20T14:04:07+08:00 训练进度 {"stage": "repair_t6", "step": 50, "mean_loss": 0.039838, "seconds": 7.67, "mlx_peak_gb": 1.782}
+2026-12-20T14:04:09+08:00 训练进度 {"stage": "repair_t6", "step": 60, "mean_loss": 0.018373, "seconds": 9.2, "mlx_peak_gb": 1.782}
+2026-12-20T14:04:14+08:00 评测 {"stage": "ties_t6", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.79}
+2026-12-20T14:04:19+08:00 评测 {"stage": "ties_t6", "split": "test", "task": "t4", "correct": 176, "total": 200, "accuracy": 88.0, "seconds": 4.86}
+2026-12-20T14:04:22+08:00 评测 {"stage": "ties_t6", "split": "test", "task": "t5", "correct": 180, "total": 200, "accuracy": 90.0, "seconds": 3.63}
+2026-12-20T14:04:28+08:00 评测 {"stage": "ties_t6", "split": "test", "task": "t6", "correct": 191, "total": 200, "accuracy": 95.5, "seconds": 5.8}
+2026-12-20T14:04:28+08:00 阶段开始 {"label": "er_t7"}
+2026-12-20T14:04:28+08:00 训练开始 {"stage": "er_t7", "trainable": 720896, "examples": 1200, "steps": 300, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 314, "sequence_length": 68}
+2026-12-20T14:04:29+08:00 训练进度 {"stage": "er_t7", "step": 1, "mean_loss": 1.966124, "seconds": 0.19, "mlx_peak_gb": 1.782}
+2026-12-20T14:04:32+08:00 训练进度 {"stage": "er_t7", "step": 25, "mean_loss": 0.454837, "seconds": 3.94, "mlx_peak_gb": 1.782}
+2026-12-20T14:04:36+08:00 训练进度 {"stage": "er_t7", "step": 50, "mean_loss": 0.167799, "seconds": 7.84, "mlx_peak_gb": 1.782}
+2026-12-20T14:04:40+08:00 训练进度 {"stage": "er_t7", "step": 75, "mean_loss": 0.135178, "seconds": 11.73, "mlx_peak_gb": 1.782}
+2026-12-20T14:04:44+08:00 训练进度 {"stage": "er_t7", "step": 100, "mean_loss": 0.089063, "seconds": 15.61, "mlx_peak_gb": 1.782}
+2026-12-20T14:04:48+08:00 训练进度 {"stage": "er_t7", "step": 125, "mean_loss": 0.032272, "seconds": 19.5, "mlx_peak_gb": 1.782}
+2026-12-20T14:04:52+08:00 训练进度 {"stage": "er_t7", "step": 150, "mean_loss": 0.015615, "seconds": 23.4, "mlx_peak_gb": 1.782}
+2026-12-20T14:04:56+08:00 训练进度 {"stage": "er_t7", "step": 175, "mean_loss": 0.035191, "seconds": 27.3, "mlx_peak_gb": 1.782}
+2026-12-20T14:05:00+08:00 训练进度 {"stage": "er_t7", "step": 200, "mean_loss": 0.022277, "seconds": 31.2, "mlx_peak_gb": 1.782}
+2026-12-20T14:05:04+08:00 训练进度 {"stage": "er_t7", "step": 225, "mean_loss": 0.00795, "seconds": 35.08, "mlx_peak_gb": 1.782}
+2026-12-20T14:05:07+08:00 训练进度 {"stage": "er_t7", "step": 250, "mean_loss": 0.010898, "seconds": 38.98, "mlx_peak_gb": 1.782}
+2026-12-20T14:05:11+08:00 训练进度 {"stage": "er_t7", "step": 275, "mean_loss": 0.007601, "seconds": 42.88, "mlx_peak_gb": 1.782}
+2026-12-20T14:05:15+08:00 训练进度 {"stage": "er_t7", "step": 300, "mean_loss": 0.004945, "seconds": 46.76, "mlx_peak_gb": 1.782}
+2026-12-20T14:05:20+08:00 评测 {"stage": "er_t7", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.81}
+2026-12-20T14:05:25+08:00 评测 {"stage": "er_t7", "split": "test", "task": "t4", "correct": 198, "total": 200, "accuracy": 99.0, "seconds": 4.83}
+2026-12-20T14:05:29+08:00 评测 {"stage": "er_t7", "split": "test", "task": "t5", "correct": 171, "total": 200, "accuracy": 85.5, "seconds": 3.64}
+2026-12-20T14:05:34+08:00 评测 {"stage": "er_t7", "split": "test", "task": "t6", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 5.05}
+2026-12-20T14:05:39+08:00 评测 {"stage": "er_t7", "split": "test", "task": "t7", "correct": 199, "total": 200, "accuracy": 99.5, "seconds": 4.94}
+2026-12-20T14:05:39+08:00 阶段开始 {"label": "ties_t7"}
+2026-12-20T14:05:39+08:00 训练开始 {"stage": "ties_t7", "trainable": 720896, "examples": 960, "steps": 240, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 314, "sequence_length": 66}
+2026-12-20T14:05:40+08:00 训练进度 {"stage": "ties_t7", "step": 1, "mean_loss": 1.165684, "seconds": 0.19, "mlx_peak_gb": 1.782}
+2026-12-20T14:05:43+08:00 训练进度 {"stage": "ties_t7", "step": 25, "mean_loss": 0.489825, "seconds": 3.87, "mlx_peak_gb": 1.782}
+2026-12-20T14:05:47+08:00 训练进度 {"stage": "ties_t7", "step": 50, "mean_loss": 0.309563, "seconds": 7.68, "mlx_peak_gb": 1.782}
+2026-12-20T14:05:51+08:00 训练进度 {"stage": "ties_t7", "step": 75, "mean_loss": 0.22448, "seconds": 11.49, "mlx_peak_gb": 1.782}
+2026-12-20T14:05:55+08:00 训练进度 {"stage": "ties_t7", "step": 100, "mean_loss": 0.206159, "seconds": 15.29, "mlx_peak_gb": 1.782}
+2026-12-20T14:05:58+08:00 训练进度 {"stage": "ties_t7", "step": 125, "mean_loss": 0.154877, "seconds": 19.09, "mlx_peak_gb": 1.782}
+2026-12-20T14:06:02+08:00 训练进度 {"stage": "ties_t7", "step": 150, "mean_loss": 0.06123, "seconds": 22.9, "mlx_peak_gb": 1.782}
+2026-12-20T14:06:06+08:00 训练进度 {"stage": "ties_t7", "step": 175, "mean_loss": 0.102844, "seconds": 26.7, "mlx_peak_gb": 1.782}
+2026-12-20T14:06:10+08:00 训练进度 {"stage": "ties_t7", "step": 200, "mean_loss": 0.086095, "seconds": 30.51, "mlx_peak_gb": 1.782}
+2026-12-20T14:06:14+08:00 训练进度 {"stage": "ties_t7", "step": 225, "mean_loss": 0.045511, "seconds": 34.29, "mlx_peak_gb": 1.782}
+2026-12-20T14:06:16+08:00 训练进度 {"stage": "ties_t7", "step": 240, "mean_loss": 0.026353, "seconds": 36.57, "mlx_peak_gb": 1.782}
+2026-12-20T14:06:18+08:00 训练开始 {"stage": "repair_t7", "trainable": 720896, "examples": 240, "steps": 60, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 414, "sequence_length": 68}
+2026-12-20T14:06:18+08:00 训练进度 {"stage": "repair_t7", "step": 1, "mean_loss": 0.191249, "seconds": 0.22, "mlx_peak_gb": 1.782}
+2026-12-20T14:06:22+08:00 训练进度 {"stage": "repair_t7", "step": 25, "mean_loss": 0.038402, "seconds": 3.98, "mlx_peak_gb": 1.782}
+2026-12-20T14:06:26+08:00 训练进度 {"stage": "repair_t7", "step": 50, "mean_loss": 0.021075, "seconds": 7.87, "mlx_peak_gb": 1.782}
+2026-12-20T14:06:28+08:00 训练进度 {"stage": "repair_t7", "step": 60, "mean_loss": 0.051551, "seconds": 9.44, "mlx_peak_gb": 1.782}
+2026-12-20T14:06:32+08:00 评测 {"stage": "ties_t7", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.79}
+2026-12-20T14:06:37+08:00 评测 {"stage": "ties_t7", "split": "test", "task": "t4", "correct": 184, "total": 200, "accuracy": 92.0, "seconds": 4.86}
+2026-12-20T14:06:41+08:00 评测 {"stage": "ties_t7", "split": "test", "task": "t5", "correct": 169, "total": 200, "accuracy": 84.5, "seconds": 3.65}
+2026-12-20T14:06:47+08:00 评测 {"stage": "ties_t7", "split": "test", "task": "t6", "correct": 198, "total": 200, "accuracy": 99.0, "seconds": 5.87}
+2026-12-20T14:06:52+08:00 评测 {"stage": "ties_t7", "split": "test", "task": "t7", "correct": 135, "total": 200, "accuracy": 67.5, "seconds": 4.83}
+2026-12-20T14:06:52+08:00 阶段开始 {"label": "er_t8"}
+2026-12-20T14:06:52+08:00 训练开始 {"stage": "er_t8", "trainable": 720896, "examples": 1200, "steps": 300, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 315, "sequence_length": 68}
+2026-12-20T14:06:52+08:00 训练进度 {"stage": "er_t8", "step": 1, "mean_loss": 0.733514, "seconds": 0.2, "mlx_peak_gb": 1.782}
+2026-12-20T14:06:56+08:00 训练进度 {"stage": "er_t8", "step": 25, "mean_loss": 0.029495, "seconds": 3.96, "mlx_peak_gb": 1.782}
+2026-12-20T14:07:00+08:00 训练进度 {"stage": "er_t8", "step": 50, "mean_loss": 0.012044, "seconds": 7.87, "mlx_peak_gb": 1.782}
+2026-12-20T14:07:04+08:00 训练进度 {"stage": "er_t8", "step": 75, "mean_loss": 0.001761, "seconds": 11.77, "mlx_peak_gb": 1.782}
+2026-12-20T14:07:08+08:00 训练进度 {"stage": "er_t8", "step": 100, "mean_loss": 0.001458, "seconds": 15.67, "mlx_peak_gb": 1.782}
+2026-12-20T14:07:12+08:00 训练进度 {"stage": "er_t8", "step": 125, "mean_loss": 0.000127, "seconds": 19.58, "mlx_peak_gb": 1.782}
+2026-12-20T14:07:16+08:00 训练进度 {"stage": "er_t8", "step": 150, "mean_loss": 0.000697, "seconds": 23.49, "mlx_peak_gb": 1.782}
+2026-12-20T14:07:19+08:00 训练进度 {"stage": "er_t8", "step": 175, "mean_loss": 0.000575, "seconds": 27.4, "mlx_peak_gb": 1.782}
+2026-12-20T14:07:23+08:00 训练进度 {"stage": "er_t8", "step": 200, "mean_loss": 0.000133, "seconds": 31.35, "mlx_peak_gb": 1.782}
+2026-12-20T14:07:27+08:00 训练进度 {"stage": "er_t8", "step": 225, "mean_loss": 0.004162, "seconds": 35.3, "mlx_peak_gb": 1.782}
+2026-12-20T14:07:31+08:00 训练进度 {"stage": "er_t8", "step": 250, "mean_loss": 0.000197, "seconds": 39.23, "mlx_peak_gb": 1.782}
+2026-12-20T14:07:35+08:00 训练进度 {"stage": "er_t8", "step": 275, "mean_loss": 0.003873, "seconds": 43.14, "mlx_peak_gb": 1.782}
+2026-12-20T14:07:39+08:00 训练进度 {"stage": "er_t8", "step": 300, "mean_loss": 0.002542, "seconds": 47.02, "mlx_peak_gb": 1.782}
+2026-12-20T14:07:44+08:00 评测 {"stage": "er_t8", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.77}
+2026-12-20T14:07:49+08:00 评测 {"stage": "er_t8", "split": "test", "task": "t4", "correct": 197, "total": 200, "accuracy": 98.5, "seconds": 4.79}
+2026-12-20T14:07:53+08:00 评测 {"stage": "er_t8", "split": "test", "task": "t5", "correct": 155, "total": 200, "accuracy": 77.5, "seconds": 3.64}
+2026-12-20T14:07:58+08:00 评测 {"stage": "er_t8", "split": "test", "task": "t6", "correct": 199, "total": 200, "accuracy": 99.5, "seconds": 5.04}
+2026-12-20T14:08:03+08:00 评测 {"stage": "er_t8", "split": "test", "task": "t7", "correct": 198, "total": 200, "accuracy": 99.0, "seconds": 4.9}
+2026-12-20T14:08:08+08:00 评测 {"stage": "er_t8", "split": "test", "task": "t8", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 5.02}
+2026-12-20T14:08:08+08:00 阶段开始 {"label": "ties_t8"}
+2026-12-20T14:08:08+08:00 训练开始 {"stage": "ties_t8", "trainable": 720896, "examples": 960, "steps": 240, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 315, "sequence_length": 68}
+2026-12-20T14:08:08+08:00 训练进度 {"stage": "ties_t8", "step": 1, "mean_loss": 0.127993, "seconds": 0.2, "mlx_peak_gb": 1.782}
+2026-12-20T14:08:12+08:00 训练进度 {"stage": "ties_t8", "step": 25, "mean_loss": 0.003392, "seconds": 3.92, "mlx_peak_gb": 1.782}
+2026-12-20T14:08:16+08:00 训练进度 {"stage": "ties_t8", "step": 50, "mean_loss": 0.00046, "seconds": 7.82, "mlx_peak_gb": 1.782}
+2026-12-20T14:08:20+08:00 训练进度 {"stage": "ties_t8", "step": 75, "mean_loss": 0.000112, "seconds": 11.71, "mlx_peak_gb": 1.782}
+2026-12-20T14:08:24+08:00 训练进度 {"stage": "ties_t8", "step": 100, "mean_loss": 1.7e-05, "seconds": 15.63, "mlx_peak_gb": 1.782}
+2026-12-20T14:08:28+08:00 训练进度 {"stage": "ties_t8", "step": 125, "mean_loss": 1.8e-05, "seconds": 19.54, "mlx_peak_gb": 1.782}
+2026-12-20T14:08:32+08:00 训练进度 {"stage": "ties_t8", "step": 150, "mean_loss": 1.5e-05, "seconds": 23.44, "mlx_peak_gb": 1.782}
+2026-12-20T14:08:35+08:00 训练进度 {"stage": "ties_t8", "step": 175, "mean_loss": 1.4e-05, "seconds": 27.36, "mlx_peak_gb": 1.782}
+2026-12-20T14:08:39+08:00 训练进度 {"stage": "ties_t8", "step": 200, "mean_loss": 1.3e-05, "seconds": 31.32, "mlx_peak_gb": 1.782}
+2026-12-20T14:08:43+08:00 训练进度 {"stage": "ties_t8", "step": 225, "mean_loss": 1.2e-05, "seconds": 35.31, "mlx_peak_gb": 1.782}
+2026-12-20T14:08:46+08:00 训练进度 {"stage": "ties_t8", "step": 240, "mean_loss": 1e-05, "seconds": 37.74, "mlx_peak_gb": 1.782}
+2026-12-20T14:08:49+08:00 训练开始 {"stage": "repair_t8", "trainable": 720896, "examples": 240, "steps": 60, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 415, "sequence_length": 68}
+2026-12-20T14:08:49+08:00 训练进度 {"stage": "repair_t8", "step": 1, "mean_loss": 0.294288, "seconds": 0.19, "mlx_peak_gb": 1.782}
+2026-12-20T14:08:53+08:00 训练进度 {"stage": "repair_t8", "step": 25, "mean_loss": 0.073106, "seconds": 3.93, "mlx_peak_gb": 1.782}
+2026-12-20T14:08:56+08:00 训练进度 {"stage": "repair_t8", "step": 50, "mean_loss": 0.028125, "seconds": 7.83, "mlx_peak_gb": 1.782}
+2026-12-20T14:08:58+08:00 训练进度 {"stage": "repair_t8", "step": 60, "mean_loss": 0.01508, "seconds": 9.39, "mlx_peak_gb": 1.782}
+2026-12-20T14:09:03+08:00 评测 {"stage": "ties_t8", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.8}
+2026-12-20T14:09:08+08:00 评测 {"stage": "ties_t8", "split": "test", "task": "t4", "correct": 186, "total": 200, "accuracy": 93.0, "seconds": 4.86}
+2026-12-20T14:09:11+08:00 评测 {"stage": "ties_t8", "split": "test", "task": "t5", "correct": 177, "total": 200, "accuracy": 88.5, "seconds": 3.68}
+2026-12-20T14:09:17+08:00 评测 {"stage": "ties_t8", "split": "test", "task": "t6", "correct": 195, "total": 200, "accuracy": 97.5, "seconds": 5.82}
+2026-12-20T14:09:22+08:00 评测 {"stage": "ties_t8", "split": "test", "task": "t7", "correct": 180, "total": 200, "accuracy": 90.0, "seconds": 4.97}
+2026-12-20T14:09:27+08:00 评测 {"stage": "ties_t8", "split": "test", "task": "t8", "correct": 152, "total": 200, "accuracy": 76.0, "seconds": 5.08}
+2026-12-20T14:09:27+08:00 阶段开始 {"label": "er_t9"}
+2026-12-20T14:09:28+08:00 训练开始 {"stage": "er_t9", "trainable": 720896, "examples": 1200, "steps": 300, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 316, "sequence_length": 68}
+2026-12-20T14:09:28+08:00 训练进度 {"stage": "er_t9", "step": 1, "mean_loss": 3.236876, "seconds": 0.21, "mlx_peak_gb": 1.782}
+2026-12-20T14:09:32+08:00 训练进度 {"stage": "er_t9", "step": 25, "mean_loss": 0.847699, "seconds": 3.95, "mlx_peak_gb": 1.782}
+2026-12-20T14:09:36+08:00 训练进度 {"stage": "er_t9", "step": 50, "mean_loss": 0.427949, "seconds": 7.85, "mlx_peak_gb": 1.782}
+2026-12-20T14:09:40+08:00 训练进度 {"stage": "er_t9", "step": 75, "mean_loss": 0.184908, "seconds": 11.75, "mlx_peak_gb": 1.782}
+2026-12-20T14:09:43+08:00 训练进度 {"stage": "er_t9", "step": 100, "mean_loss": 0.133685, "seconds": 15.65, "mlx_peak_gb": 1.782}
+2026-12-20T14:09:47+08:00 训练进度 {"stage": "er_t9", "step": 125, "mean_loss": 0.126758, "seconds": 19.57, "mlx_peak_gb": 1.782}
+2026-12-20T14:09:51+08:00 训练进度 {"stage": "er_t9", "step": 150, "mean_loss": 0.198551, "seconds": 23.49, "mlx_peak_gb": 1.782}
+2026-12-20T14:09:55+08:00 训练进度 {"stage": "er_t9", "step": 175, "mean_loss": 0.154292, "seconds": 27.4, "mlx_peak_gb": 1.782}
+2026-12-20T14:09:59+08:00 训练进度 {"stage": "er_t9", "step": 200, "mean_loss": 0.14365, "seconds": 31.33, "mlx_peak_gb": 1.782}
+2026-12-20T14:10:03+08:00 训练进度 {"stage": "er_t9", "step": 225, "mean_loss": 0.112543, "seconds": 35.25, "mlx_peak_gb": 1.782}
+2026-12-20T14:10:07+08:00 训练进度 {"stage": "er_t9", "step": 250, "mean_loss": 0.087111, "seconds": 39.17, "mlx_peak_gb": 1.782}
+2026-12-20T14:10:11+08:00 训练进度 {"stage": "er_t9", "step": 275, "mean_loss": 0.118452, "seconds": 43.1, "mlx_peak_gb": 1.782}
+2026-12-20T14:10:15+08:00 训练进度 {"stage": "er_t9", "step": 300, "mean_loss": 0.063049, "seconds": 47.03, "mlx_peak_gb": 1.782}
+2026-12-20T14:10:20+08:00 评测 {"stage": "er_t9", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.88}
+2026-12-20T14:10:25+08:00 评测 {"stage": "er_t9", "split": "test", "task": "t4", "correct": 191, "total": 200, "accuracy": 95.5, "seconds": 4.92}
+2026-12-20T14:10:29+08:00 评测 {"stage": "er_t9", "split": "test", "task": "t5", "correct": 158, "total": 200, "accuracy": 79.0, "seconds": 3.72}
+2026-12-20T14:10:35+08:00 评测 {"stage": "er_t9", "split": "test", "task": "t6", "correct": 194, "total": 200, "accuracy": 97.0, "seconds": 5.87}
+2026-12-20T14:10:40+08:00 评测 {"stage": "er_t9", "split": "test", "task": "t7", "correct": 196, "total": 200, "accuracy": 98.0, "seconds": 4.93}
+2026-12-20T14:10:45+08:00 评测 {"stage": "er_t9", "split": "test", "task": "t8", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 5.08}
+2026-12-20T14:10:48+08:00 评测 {"stage": "er_t9", "split": "test", "task": "t9", "correct": 179, "total": 200, "accuracy": 89.5, "seconds": 3.78}
+2026-12-20T14:10:48+08:00 阶段开始 {"label": "ties_t9"}
+2026-12-20T14:10:49+08:00 训练开始 {"stage": "ties_t9", "trainable": 720896, "examples": 960, "steps": 240, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 316, "sequence_length": 58}
+2026-12-20T14:10:49+08:00 训练进度 {"stage": "ties_t9", "step": 1, "mean_loss": 2.32903, "seconds": 0.16, "mlx_peak_gb": 1.782}
+2026-12-20T14:10:52+08:00 训练进度 {"stage": "ties_t9", "step": 25, "mean_loss": 1.217563, "seconds": 3.24, "mlx_peak_gb": 1.782}
+2026-12-20T14:10:55+08:00 训练进度 {"stage": "ties_t9", "step": 50, "mean_loss": 0.946832, "seconds": 6.45, "mlx_peak_gb": 1.782}
+2026-12-20T14:10:59+08:00 训练进度 {"stage": "ties_t9", "step": 75, "mean_loss": 0.686183, "seconds": 9.67, "mlx_peak_gb": 1.782}
+2026-12-20T14:11:02+08:00 训练进度 {"stage": "ties_t9", "step": 100, "mean_loss": 0.329008, "seconds": 12.9, "mlx_peak_gb": 1.782}
+2026-12-20T14:11:05+08:00 训练进度 {"stage": "ties_t9", "step": 125, "mean_loss": 0.187546, "seconds": 16.13, "mlx_peak_gb": 1.782}
+2026-12-20T14:11:08+08:00 训练进度 {"stage": "ties_t9", "step": 150, "mean_loss": 0.231105, "seconds": 19.35, "mlx_peak_gb": 1.782}
+2026-12-20T14:11:11+08:00 训练进度 {"stage": "ties_t9", "step": 175, "mean_loss": 0.123935, "seconds": 22.58, "mlx_peak_gb": 1.782}
+2026-12-20T14:11:15+08:00 训练进度 {"stage": "ties_t9", "step": 200, "mean_loss": 0.152075, "seconds": 25.81, "mlx_peak_gb": 1.782}
+2026-12-20T14:11:18+08:00 训练进度 {"stage": "ties_t9", "step": 225, "mean_loss": 0.168159, "seconds": 29.0, "mlx_peak_gb": 1.782}
+2026-12-20T14:11:20+08:00 训练进度 {"stage": "ties_t9", "step": 240, "mean_loss": 0.164645, "seconds": 30.95, "mlx_peak_gb": 1.782}
+2026-12-20T14:11:23+08:00 训练开始 {"stage": "repair_t9", "trainable": 720896, "examples": 240, "steps": 60, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 416, "sequence_length": 68}
+2026-12-20T14:11:23+08:00 训练进度 {"stage": "repair_t9", "step": 1, "mean_loss": 0.285068, "seconds": 0.19, "mlx_peak_gb": 1.782}
+2026-12-20T14:11:26+08:00 训练进度 {"stage": "repair_t9", "step": 25, "mean_loss": 0.047798, "seconds": 3.92, "mlx_peak_gb": 1.782}
+2026-12-20T14:11:30+08:00 训练进度 {"stage": "repair_t9", "step": 50, "mean_loss": 0.018266, "seconds": 7.81, "mlx_peak_gb": 1.782}
+2026-12-20T14:11:32+08:00 训练进度 {"stage": "repair_t9", "step": 60, "mean_loss": 0.028011, "seconds": 9.38, "mlx_peak_gb": 1.782}
+2026-12-20T14:11:37+08:00 评测 {"stage": "ties_t9", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.79}
+2026-12-20T14:11:42+08:00 评测 {"stage": "ties_t9", "split": "test", "task": "t4", "correct": 183, "total": 200, "accuracy": 91.5, "seconds": 4.91}
+2026-12-20T14:11:45+08:00 评测 {"stage": "ties_t9", "split": "test", "task": "t5", "correct": 166, "total": 200, "accuracy": 83.0, "seconds": 3.7}
+2026-12-20T14:11:51+08:00 评测 {"stage": "ties_t9", "split": "test", "task": "t6", "correct": 193, "total": 200, "accuracy": 96.5, "seconds": 5.85}
+2026-12-20T14:11:56+08:00 评测 {"stage": "ties_t9", "split": "test", "task": "t7", "correct": 182, "total": 200, "accuracy": 91.0, "seconds": 4.94}
+2026-12-20T14:12:01+08:00 评测 {"stage": "ties_t9", "split": "test", "task": "t8", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 5.07}
+2026-12-20T14:12:05+08:00 评测 {"stage": "ties_t9", "split": "test", "task": "t9", "correct": 93, "total": 200, "accuracy": 46.5, "seconds": 3.8}
+2026-12-20T14:12:05+08:00 阶段开始 {"label": "er_t10"}
+2026-12-20T14:12:05+08:00 训练开始 {"stage": "er_t10", "trainable": 720896, "examples": 1200, "steps": 300, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 317, "sequence_length": 68}
+2026-12-20T14:12:06+08:00 训练进度 {"stage": "er_t10", "step": 1, "mean_loss": 2.983825, "seconds": 0.19, "mlx_peak_gb": 1.782}
+2026-12-20T14:12:09+08:00 训练进度 {"stage": "er_t10", "step": 25, "mean_loss": 0.843109, "seconds": 3.96, "mlx_peak_gb": 1.782}
+2026-12-20T14:12:13+08:00 训练进度 {"stage": "er_t10", "step": 50, "mean_loss": 0.64659, "seconds": 7.89, "mlx_peak_gb": 1.782}
+2026-12-20T14:12:17+08:00 训练进度 {"stage": "er_t10", "step": 75, "mean_loss": 0.648727, "seconds": 11.81, "mlx_peak_gb": 1.782}
+2026-12-20T14:12:21+08:00 训练进度 {"stage": "er_t10", "step": 100, "mean_loss": 0.62598, "seconds": 15.75, "mlx_peak_gb": 1.782}
+2026-12-20T14:12:25+08:00 训练进度 {"stage": "er_t10", "step": 125, "mean_loss": 0.398827, "seconds": 19.7, "mlx_peak_gb": 1.782}
+2026-12-20T14:12:29+08:00 训练进度 {"stage": "er_t10", "step": 150, "mean_loss": 0.202962, "seconds": 23.64, "mlx_peak_gb": 1.782}
+2026-12-20T14:12:33+08:00 训练进度 {"stage": "er_t10", "step": 175, "mean_loss": 0.174765, "seconds": 27.59, "mlx_peak_gb": 1.782}
+2026-12-20T14:12:37+08:00 训练进度 {"stage": "er_t10", "step": 200, "mean_loss": 0.184924, "seconds": 31.54, "mlx_peak_gb": 1.782}
+2026-12-20T14:12:41+08:00 训练进度 {"stage": "er_t10", "step": 225, "mean_loss": 0.110818, "seconds": 35.49, "mlx_peak_gb": 1.782}
+2026-12-20T14:12:45+08:00 训练进度 {"stage": "er_t10", "step": 250, "mean_loss": 0.095743, "seconds": 39.43, "mlx_peak_gb": 1.782}
+2026-12-20T14:12:49+08:00 训练进度 {"stage": "er_t10", "step": 275, "mean_loss": 0.100072, "seconds": 43.38, "mlx_peak_gb": 1.782}
+2026-12-20T14:12:53+08:00 训练进度 {"stage": "er_t10", "step": 300, "mean_loss": 0.088374, "seconds": 47.34, "mlx_peak_gb": 1.782}
+2026-12-20T14:12:58+08:00 评测 {"stage": "er_t10", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.8}
+2026-12-20T14:13:03+08:00 评测 {"stage": "er_t10", "split": "test", "task": "t4", "correct": 190, "total": 200, "accuracy": 95.0, "seconds": 4.87}
+2026-12-20T14:13:07+08:00 评测 {"stage": "er_t10", "split": "test", "task": "t5", "correct": 168, "total": 200, "accuracy": 84.0, "seconds": 3.7}
+2026-12-20T14:13:12+08:00 评测 {"stage": "er_t10", "split": "test", "task": "t6", "correct": 196, "total": 200, "accuracy": 98.0, "seconds": 5.11}
+2026-12-20T14:13:17+08:00 评测 {"stage": "er_t10", "split": "test", "task": "t7", "correct": 197, "total": 200, "accuracy": 98.5, "seconds": 4.97}
+2026-12-20T14:13:22+08:00 评测 {"stage": "er_t10", "split": "test", "task": "t8", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 5.07}
+2026-12-20T14:13:25+08:00 评测 {"stage": "er_t10", "split": "test", "task": "t9", "correct": 169, "total": 200, "accuracy": 84.5, "seconds": 3.78}
+2026-12-20T14:13:29+08:00 评测 {"stage": "er_t10", "split": "test", "task": "t10", "correct": 176, "total": 200, "accuracy": 88.0, "seconds": 3.76}
+2026-12-20T14:13:29+08:00 阶段开始 {"label": "ties_t10"}
+2026-12-20T14:13:30+08:00 训练开始 {"stage": "ties_t10", "trainable": 720896, "examples": 960, "steps": 240, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 317, "sequence_length": 58}
+2026-12-20T14:13:30+08:00 训练进度 {"stage": "ties_t10", "step": 1, "mean_loss": 1.932244, "seconds": 0.15, "mlx_peak_gb": 1.782}
+2026-12-20T14:13:33+08:00 训练进度 {"stage": "ties_t10", "step": 25, "mean_loss": 1.362976, "seconds": 3.22, "mlx_peak_gb": 1.782}
+2026-12-20T14:13:36+08:00 训练进度 {"stage": "ties_t10", "step": 50, "mean_loss": 1.09368, "seconds": 6.45, "mlx_peak_gb": 1.782}
+2026-12-20T14:13:39+08:00 训练进度 {"stage": "ties_t10", "step": 75, "mean_loss": 0.685967, "seconds": 9.69, "mlx_peak_gb": 1.782}
+2026-12-20T14:13:43+08:00 训练进度 {"stage": "ties_t10", "step": 100, "mean_loss": 0.328924, "seconds": 12.9, "mlx_peak_gb": 1.782}
+2026-12-20T14:13:46+08:00 训练进度 {"stage": "ties_t10", "step": 125, "mean_loss": 0.285969, "seconds": 16.13, "mlx_peak_gb": 1.782}
+2026-12-20T14:13:49+08:00 训练进度 {"stage": "ties_t10", "step": 150, "mean_loss": 0.307126, "seconds": 19.37, "mlx_peak_gb": 1.782}
+2026-12-20T14:13:52+08:00 训练进度 {"stage": "ties_t10", "step": 175, "mean_loss": 0.187745, "seconds": 22.6, "mlx_peak_gb": 1.782}
+2026-12-20T14:13:55+08:00 训练进度 {"stage": "ties_t10", "step": 200, "mean_loss": 0.180943, "seconds": 25.79, "mlx_peak_gb": 1.782}
+2026-12-20T14:13:59+08:00 训练进度 {"stage": "ties_t10", "step": 225, "mean_loss": 0.150741, "seconds": 29.03, "mlx_peak_gb": 1.782}
+2026-12-20T14:14:01+08:00 训练进度 {"stage": "ties_t10", "step": 240, "mean_loss": 0.13936, "seconds": 30.98, "mlx_peak_gb": 1.782}
+2026-12-20T14:14:04+08:00 训练开始 {"stage": "repair_t10", "trainable": 720896, "examples": 240, "steps": 60, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 417, "sequence_length": 68}
+2026-12-20T14:14:04+08:00 训练进度 {"stage": "repair_t10", "step": 1, "mean_loss": 0.292626, "seconds": 0.19, "mlx_peak_gb": 1.782}
+2026-12-20T14:14:08+08:00 训练进度 {"stage": "repair_t10", "step": 25, "mean_loss": 0.101369, "seconds": 3.95, "mlx_peak_gb": 1.782}
+2026-12-20T14:14:12+08:00 训练进度 {"stage": "repair_t10", "step": 50, "mean_loss": 0.118474, "seconds": 7.85, "mlx_peak_gb": 1.782}
+2026-12-20T14:14:13+08:00 训练进度 {"stage": "repair_t10", "step": 60, "mean_loss": 0.053159, "seconds": 9.42, "mlx_peak_gb": 1.782}
+2026-12-20T14:14:18+08:00 评测 {"stage": "ties_t10", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.81}
+2026-12-20T14:14:23+08:00 评测 {"stage": "ties_t10", "split": "test", "task": "t4", "correct": 176, "total": 200, "accuracy": 88.0, "seconds": 4.82}
+2026-12-20T14:14:27+08:00 评测 {"stage": "ties_t10", "split": "test", "task": "t5", "correct": 168, "total": 200, "accuracy": 84.0, "seconds": 3.73}
+2026-12-20T14:14:33+08:00 评测 {"stage": "ties_t10", "split": "test", "task": "t6", "correct": 190, "total": 200, "accuracy": 95.0, "seconds": 5.85}
+2026-12-20T14:14:37+08:00 评测 {"stage": "ties_t10", "split": "test", "task": "t7", "correct": 168, "total": 200, "accuracy": 84.0, "seconds": 4.9}
+2026-12-20T14:14:43+08:00 评测 {"stage": "ties_t10", "split": "test", "task": "t8", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 5.08}
+2026-12-20T14:14:46+08:00 评测 {"stage": "ties_t10", "split": "test", "task": "t9", "correct": 126, "total": 200, "accuracy": 63.0, "seconds": 3.73}
+2026-12-20T14:14:50+08:00 评测 {"stage": "ties_t10", "split": "test", "task": "t10", "correct": 15, "total": 200, "accuracy": 7.5, "seconds": 3.73}
+2026-12-20T14:14:50+08:00 阶段开始 {"label": "er_t11"}
+2026-12-20T14:14:50+08:00 训练开始 {"stage": "er_t11", "trainable": 720896, "examples": 1200, "steps": 300, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 318, "sequence_length": 68}
+2026-12-20T14:14:51+08:00 训练进度 {"stage": "er_t11", "step": 1, "mean_loss": 2.605627, "seconds": 0.19, "mlx_peak_gb": 1.782}
+2026-12-20T14:14:54+08:00 训练进度 {"stage": "er_t11", "step": 25, "mean_loss": 0.66519, "seconds": 3.97, "mlx_peak_gb": 1.782}
+2026-12-20T14:14:58+08:00 训练进度 {"stage": "er_t11", "step": 50, "mean_loss": 0.227041, "seconds": 7.91, "mlx_peak_gb": 1.782}
+2026-12-20T14:15:02+08:00 训练进度 {"stage": "er_t11", "step": 75, "mean_loss": 0.147818, "seconds": 11.87, "mlx_peak_gb": 1.782}
+2026-12-20T14:15:06+08:00 训练进度 {"stage": "er_t11", "step": 100, "mean_loss": 0.078236, "seconds": 15.83, "mlx_peak_gb": 1.782}
+2026-12-20T14:15:10+08:00 训练进度 {"stage": "er_t11", "step": 125, "mean_loss": 0.045584, "seconds": 19.78, "mlx_peak_gb": 1.782}
+2026-12-20T14:15:14+08:00 训练进度 {"stage": "er_t11", "step": 150, "mean_loss": 0.052993, "seconds": 23.74, "mlx_peak_gb": 1.782}
+2026-12-20T14:15:18+08:00 训练进度 {"stage": "er_t11", "step": 175, "mean_loss": 0.085351, "seconds": 27.72, "mlx_peak_gb": 1.782}
+2026-12-20T14:15:22+08:00 训练进度 {"stage": "er_t11", "step": 200, "mean_loss": 0.080507, "seconds": 31.68, "mlx_peak_gb": 1.782}
+2026-12-20T14:15:26+08:00 训练进度 {"stage": "er_t11", "step": 225, "mean_loss": 0.053854, "seconds": 35.65, "mlx_peak_gb": 1.782}
+2026-12-20T14:15:30+08:00 训练进度 {"stage": "er_t11", "step": 250, "mean_loss": 0.052137, "seconds": 39.62, "mlx_peak_gb": 1.782}
+2026-12-20T14:15:34+08:00 训练进度 {"stage": "er_t11", "step": 275, "mean_loss": 0.019707, "seconds": 43.59, "mlx_peak_gb": 1.782}
+2026-12-20T14:15:38+08:00 训练进度 {"stage": "er_t11", "step": 300, "mean_loss": 0.01623, "seconds": 47.56, "mlx_peak_gb": 1.782}
+2026-12-20T14:15:43+08:00 评测 {"stage": "er_t11", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.8}
+2026-12-20T14:15:48+08:00 评测 {"stage": "er_t11", "split": "test", "task": "t4", "correct": 186, "total": 200, "accuracy": 93.0, "seconds": 4.88}
+2026-12-20T14:15:52+08:00 评测 {"stage": "er_t11", "split": "test", "task": "t5", "correct": 165, "total": 200, "accuracy": 82.5, "seconds": 3.74}
+2026-12-20T14:15:57+08:00 评测 {"stage": "er_t11", "split": "test", "task": "t6", "correct": 194, "total": 200, "accuracy": 97.0, "seconds": 5.15}
+2026-12-20T14:16:02+08:00 评测 {"stage": "er_t11", "split": "test", "task": "t7", "correct": 193, "total": 200, "accuracy": 96.5, "seconds": 4.97}
+2026-12-20T14:16:07+08:00 评测 {"stage": "er_t11", "split": "test", "task": "t8", "correct": 198, "total": 200, "accuracy": 99.0, "seconds": 5.11}
+2026-12-20T14:16:11+08:00 评测 {"stage": "er_t11", "split": "test", "task": "t9", "correct": 172, "total": 200, "accuracy": 86.0, "seconds": 3.77}
+2026-12-20T14:16:15+08:00 评测 {"stage": "er_t11", "split": "test", "task": "t10", "correct": 177, "total": 200, "accuracy": 88.5, "seconds": 3.78}
+2026-12-20T14:16:19+08:00 评测 {"stage": "er_t11", "split": "test", "task": "t11", "correct": 194, "total": 200, "accuracy": 97.0, "seconds": 4.14}
+2026-12-20T14:16:19+08:00 阶段开始 {"label": "ties_t11"}
+2026-12-20T14:16:19+08:00 训练开始 {"stage": "ties_t11", "trainable": 720896, "examples": 960, "steps": 240, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 318, "sequence_length": 59}
+2026-12-20T14:16:19+08:00 训练进度 {"stage": "ties_t11", "step": 1, "mean_loss": 1.433159, "seconds": 0.16, "mlx_peak_gb": 1.782}
+2026-12-20T14:16:22+08:00 训练进度 {"stage": "ties_t11", "step": 25, "mean_loss": 0.652119, "seconds": 3.36, "mlx_peak_gb": 1.782}
+2026-12-20T14:16:26+08:00 训练进度 {"stage": "ties_t11", "step": 50, "mean_loss": 0.146502, "seconds": 6.74, "mlx_peak_gb": 1.782}
+2026-12-20T14:16:29+08:00 训练进度 {"stage": "ties_t11", "step": 75, "mean_loss": 0.093746, "seconds": 10.12, "mlx_peak_gb": 1.782}
+2026-12-20T14:16:33+08:00 训练进度 {"stage": "ties_t11", "step": 100, "mean_loss": 0.087107, "seconds": 13.5, "mlx_peak_gb": 1.782}
+2026-12-20T14:16:36+08:00 训练进度 {"stage": "ties_t11", "step": 125, "mean_loss": 0.083201, "seconds": 16.87, "mlx_peak_gb": 1.782}
+2026-12-20T14:16:39+08:00 训练进度 {"stage": "ties_t11", "step": 150, "mean_loss": 0.099798, "seconds": 20.25, "mlx_peak_gb": 1.782}
+2026-12-20T14:16:43+08:00 训练进度 {"stage": "ties_t11", "step": 175, "mean_loss": 0.07953, "seconds": 23.63, "mlx_peak_gb": 1.782}
+2026-12-20T14:16:46+08:00 训练进度 {"stage": "ties_t11", "step": 200, "mean_loss": 0.112139, "seconds": 27.0, "mlx_peak_gb": 1.782}
+2026-12-20T14:16:49+08:00 训练进度 {"stage": "ties_t11", "step": 225, "mean_loss": 0.037161, "seconds": 30.41, "mlx_peak_gb": 1.782}
+2026-12-20T14:16:52+08:00 训练进度 {"stage": "ties_t11", "step": 240, "mean_loss": 0.045244, "seconds": 32.43, "mlx_peak_gb": 1.782}
+2026-12-20T14:16:55+08:00 训练开始 {"stage": "repair_t11", "trainable": 720896, "examples": 240, "steps": 60, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 418, "sequence_length": 68}
+2026-12-20T14:16:56+08:00 训练进度 {"stage": "repair_t11", "step": 1, "mean_loss": 0.37539, "seconds": 0.19, "mlx_peak_gb": 1.782}
+2026-12-20T14:16:59+08:00 训练进度 {"stage": "repair_t11", "step": 25, "mean_loss": 0.274537, "seconds": 3.89, "mlx_peak_gb": 1.782}
+2026-12-20T14:17:03+08:00 训练进度 {"stage": "repair_t11", "step": 50, "mean_loss": 0.109376, "seconds": 7.8, "mlx_peak_gb": 1.782}
+2026-12-20T14:17:05+08:00 训练进度 {"stage": "repair_t11", "step": 60, "mean_loss": 0.07313, "seconds": 9.38, "mlx_peak_gb": 1.782}
+2026-12-20T14:17:10+08:00 评测 {"stage": "ties_t11", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.81}
+2026-12-20T14:17:14+08:00 评测 {"stage": "ties_t11", "split": "test", "task": "t4", "correct": 171, "total": 200, "accuracy": 85.5, "seconds": 4.85}
+2026-12-20T14:17:18+08:00 评测 {"stage": "ties_t11", "split": "test", "task": "t5", "correct": 166, "total": 200, "accuracy": 83.0, "seconds": 3.74}
+2026-12-20T14:17:24+08:00 评测 {"stage": "ties_t11", "split": "test", "task": "t6", "correct": 194, "total": 200, "accuracy": 97.0, "seconds": 5.87}
+2026-12-20T14:17:29+08:00 评测 {"stage": "ties_t11", "split": "test", "task": "t7", "correct": 138, "total": 200, "accuracy": 69.0, "seconds": 4.84}
+2026-12-20T14:17:34+08:00 评测 {"stage": "ties_t11", "split": "test", "task": "t8", "correct": 198, "total": 200, "accuracy": 99.0, "seconds": 5.09}
+2026-12-20T14:17:38+08:00 评测 {"stage": "ties_t11", "split": "test", "task": "t9", "correct": 97, "total": 200, "accuracy": 48.5, "seconds": 3.77}
+2026-12-20T14:17:42+08:00 评测 {"stage": "ties_t11", "split": "test", "task": "t10", "correct": 100, "total": 200, "accuracy": 50.0, "seconds": 3.75}
+2026-12-20T14:17:46+08:00 评测 {"stage": "ties_t11", "split": "test", "task": "t11", "correct": 29, "total": 200, "accuracy": 14.5, "seconds": 4.19}
+2026-12-20T14:17:46+08:00 阶段开始 {"label": "er_t12"}
+2026-12-20T14:17:46+08:00 训练开始 {"stage": "er_t12", "trainable": 720896, "examples": 1200, "steps": 300, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 319, "sequence_length": 68}
+2026-12-20T14:17:46+08:00 训练进度 {"stage": "er_t12", "step": 1, "mean_loss": 4.76192, "seconds": 0.19, "mlx_peak_gb": 1.782}
+2026-12-20T14:17:50+08:00 训练进度 {"stage": "er_t12", "step": 25, "mean_loss": 0.59025, "seconds": 3.96, "mlx_peak_gb": 1.782}
+2026-12-20T14:17:54+08:00 训练进度 {"stage": "er_t12", "step": 50, "mean_loss": 0.226715, "seconds": 7.94, "mlx_peak_gb": 1.782}
+2026-12-20T14:17:58+08:00 训练进度 {"stage": "er_t12", "step": 75, "mean_loss": 0.112409, "seconds": 11.92, "mlx_peak_gb": 1.782}
+2026-12-20T14:18:02+08:00 训练进度 {"stage": "er_t12", "step": 100, "mean_loss": 0.064879, "seconds": 15.89, "mlx_peak_gb": 1.782}
+2026-12-20T14:18:06+08:00 训练进度 {"stage": "er_t12", "step": 125, "mean_loss": 0.050661, "seconds": 19.87, "mlx_peak_gb": 1.782}
+2026-12-20T14:18:10+08:00 训练进度 {"stage": "er_t12", "step": 150, "mean_loss": 0.029584, "seconds": 23.84, "mlx_peak_gb": 1.782}
+2026-12-20T14:18:14+08:00 训练进度 {"stage": "er_t12", "step": 175, "mean_loss": 0.031371, "seconds": 27.81, "mlx_peak_gb": 1.782}
+2026-12-20T14:18:18+08:00 训练进度 {"stage": "er_t12", "step": 200, "mean_loss": 0.021879, "seconds": 31.78, "mlx_peak_gb": 1.782}
+2026-12-20T14:18:22+08:00 训练进度 {"stage": "er_t12", "step": 225, "mean_loss": 0.036593, "seconds": 35.77, "mlx_peak_gb": 1.782}
+2026-12-20T14:18:26+08:00 训练进度 {"stage": "er_t12", "step": 250, "mean_loss": 0.019823, "seconds": 39.75, "mlx_peak_gb": 1.782}
+2026-12-20T14:18:30+08:00 训练进度 {"stage": "er_t12", "step": 275, "mean_loss": 0.034955, "seconds": 43.73, "mlx_peak_gb": 1.782}
+2026-12-20T14:18:34+08:00 训练进度 {"stage": "er_t12", "step": 300, "mean_loss": 0.013032, "seconds": 47.7, "mlx_peak_gb": 1.782}
+2026-12-20T14:18:39+08:00 评测 {"stage": "er_t12", "split": "test", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.8}
+2026-12-20T14:18:44+08:00 评测 {"stage": "er_t12", "split": "test", "task": "t4", "correct": 191, "total": 200, "accuracy": 95.5, "seconds": 4.9}
+2026-12-20T14:18:48+08:00 评测 {"stage": "er_t12", "split": "test", "task": "t5", "correct": 155, "total": 200, "accuracy": 77.5, "seconds": 3.75}
+2026-12-20T14:18:53+08:00 评测 {"stage": "er_t12", "split": "test", "task": "t6", "correct": 196, "total": 200, "accuracy": 98.0, "seconds": 5.16}
+2026-12-20T14:18:58+08:00 评测 {"stage": "er_t12", "split": "test", "task": "t7", "correct": 193, "total": 200, "accuracy": 96.5, "seconds": 4.97}
+2026-12-20T14:19:03+08:00 评测 {"stage": "er_t12", "split": "test", "task": "t8", "correct": 199, "total": 200, "accuracy": 99.5, "seconds": 5.1}
+2026-12-20T14:19:07+08:00 评测 {"stage": "er_t12", "split": "test", "task": "t9", "correct": 170, "total": 200, "accuracy": 85.0, "seconds": 3.82}
+2026-12-20T14:19:11+08:00 评测 {"stage": "er_t12", "split": "test", "task": "t10", "correct": 162, "total": 200, "accuracy": 81.0, "seconds": 3.8}
+2026-12-20T14:19:15+08:00 评测 {"stage": "er_t12", "split": "test", "task": "t11", "correct": 183, "total": 200, "accuracy": 91.5, "seconds": 4.19}
+2026-12-20T14:19:19+08:00 评测 {"stage": "er_t12", "split": "test", "task": "t12", "correct": 192, "total": 200, "accuracy": 96.0, "seconds": 4.19}
+2026-12-20T14:19:24+08:00 评测 {"stage": "er_t12", "split": "probe", "task": "t3", "correct": 200, "total": 200, "accuracy": 100.0, "seconds": 4.66}
+2026-12-20T14:19:29+08:00 评测 {"stage": "er_t12", "split": "probe", "task": "t4", "correct": 62, "total": 200, "accuracy": 31.0, "seconds": 5.1}
+2026-12-20T14:19:34+08:00 评测 {"stage": "er_t12", "split": "probe", "task": "t5", "correct": 42, "total": 200, "accuracy": 21.0, "seconds": 5.29}
+2026-12-20T14:19:40+08:00 评测 {"stage": "er_t12", "split": "probe", "task": "t6", "correct": 1, "total": 200, "accuracy": 0.5, "seconds": 5.81}
+2026-12-20T14:19:45+08:00 评测 {"stage": "er_t12", "split": "probe", "task": "t7", "correct": 93, "total": 200, "accuracy": 46.5, "seconds": 5.08}
+2026-12-20T14:19:51+08:00 评测 {"stage": "er_t12", "split": "probe", "task": "t8", "correct": 37, "total": 200, "accuracy": 18.5, "seconds": 5.86}
+2026-12-20T14:19:54+08:00 评测 {"stage": "er_t12", "split": "probe", "task": "t9", "correct": 8, "total": 200, "accuracy": 4.0, "seconds": 3.67}
+2026-12-20T14:19:58+08:00 评测 {"stage": "er_t12", "split": "probe", "task": "t10", "correct": 7, "total": 200, "accuracy": 3.5, "seconds": 3.66}
+2026-12-20T14:20:03+08:00 评测 {"stage": "er_t12", "split": "probe", "task": "t11", "correct": 59, "total": 200, "accuracy": 29.5, "seconds": 4.8}
+2026-12-20T14:20:07+08:00 评测 {"stage": "er_t12", "split": "probe", "task": "t12", "correct": 138, "total": 200, "accuracy": 69.0, "seconds": 4.35}
+2026-12-20T14:20:07+08:00 阶段开始 {"label": "ties_t12"}
+2026-12-20T14:20:08+08:00 训练开始 {"stage": "ties_t12", "trainable": 720896, "examples": 960, "steps": 240, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 319, "sequence_length": 59}
+2026-12-20T14:20:08+08:00 训练进度 {"stage": "ties_t12", "step": 1, "mean_loss": 2.205966, "seconds": 0.16, "mlx_peak_gb": 1.782}
+2026-12-20T14:20:11+08:00 训练进度 {"stage": "ties_t12", "step": 25, "mean_loss": 0.906766, "seconds": 3.37, "mlx_peak_gb": 1.782}
+2026-12-20T14:20:15+08:00 训练进度 {"stage": "ties_t12", "step": 50, "mean_loss": 0.250015, "seconds": 6.75, "mlx_peak_gb": 1.782}
+2026-12-20T14:20:18+08:00 训练进度 {"stage": "ties_t12", "step": 75, "mean_loss": 0.094311, "seconds": 10.15, "mlx_peak_gb": 1.782}
+2026-12-20T14:20:22+08:00 训练进度 {"stage": "ties_t12", "step": 100, "mean_loss": 0.081922, "seconds": 13.55, "mlx_peak_gb": 1.782}
+2026-12-20T14:20:25+08:00 训练进度 {"stage": "ties_t12", "step": 125, "mean_loss": 0.045617, "seconds": 16.96, "mlx_peak_gb": 1.782}
+2026-12-20T14:20:28+08:00 训练进度 {"stage": "ties_t12", "step": 150, "mean_loss": 0.039285, "seconds": 20.36, "mlx_peak_gb": 1.782}
+2026-12-20T14:20:32+08:00 训练进度 {"stage": "ties_t12", "step": 175, "mean_loss": 0.038239, "seconds": 23.75, "mlx_peak_gb": 1.782}
+2026-12-20T14:20:35+08:00 训练进度 {"stage": "ties_t12", "step": 200, "mean_loss": 0.026915, "seconds": 27.14, "mlx_peak_gb": 1.782}
+2026-12-20T14:20:39+08:00 训练进度 {"stage": "ties_t12", "step": 225, "mean_loss": 0.032932, "seconds": 30.55, "mlx_peak_gb": 1.782}
+2026-12-20T14:20:41+08:00 训练进度 {"stage": "ties_t12", "step": 240, "mean_loss": 0.027548, "seconds": 32.6, "mlx_peak_gb": 1.782}
+2026-12-20T14:20:45+08:00 训练开始 {"stage": "repair_t12", "trainable": 720896, "examples": 240, "steps": 60, "lr": 0.0001, "optimizer": "Adam", "batch": 4, "seed": 419, "sequence_length": 68}
+2026-12-20T14:20:45+08:00 训练进度 {"stage": "repair_t12", "step": 1, "mean_loss": 0.255687, "seconds": 0.19, "mlx_peak_gb": 1.782}
+2026-12-20T14:20:49+08:00 训练进度 {"stage": "repair_t12", "step": 25, "mean_loss": 0.22933, "seconds": 3.93, "mlx_peak_gb": 1.782}
+2026-12-20T14:20:53+08:00 训练进度 {"stage": "repair_t12", "step": 50, "mean_loss": 0.211789, "seconds": 7.83, "mlx_peak_gb": 1.782}
+2026-12-20T14:20:54+08:00 训练进度 {"stage": "repair_t12", "step": 60, "mean_loss": 0.09059, "seconds": 9.42, "mlx_peak_gb": 1.782}
+2026-12-20T14:20:59+08:00 评测 {"stage": "ties_t12", "split": "test", "task": "t3", "correct": 198, "total": 200, "accuracy": 99.0, "seconds": 4.82}
+2026-12-20T14:21:05+08:00 评测 {"stage": "ties_t12", "split": "test", "task": "t4", "correct": 164, "total": 200, "accuracy": 82.0, "seconds": 5.23}
+2026-12-20T14:21:08+08:00 评测 {"stage": "ties_t12", "split": "test", "task": "t5", "correct": 100, "total": 200, "accuracy": 50.0, "seconds": 3.77}
+2026-12-20T14:21:14+08:00 评测 {"stage": "ties_t12", "split": "test", "task": "t6", "correct": 191, "total": 200, "accuracy": 95.5, "seconds": 5.85}
+2026-12-20T14:21:19+08:00 评测 {"stage": "ties_t12", "split": "test", "task": "t7", "correct": 145, "total": 200, "accuracy": 72.5, "seconds": 4.98}
+2026-12-20T14:21:24+08:00 评测 {"stage": "ties_t12", "split": "test", "task": "t8", "correct": 199, "total": 200, "accuracy": 99.5, "seconds": 5.14}
+2026-12-20T14:21:28+08:00 评测 {"stage": "ties_t12", "split": "test", "task": "t9", "correct": 103, "total": 200, "accuracy": 51.5, "seconds": 3.78}
+2026-12-20T14:21:32+08:00 评测 {"stage": "ties_t12", "split": "test", "task": "t10", "correct": 83, "total": 200, "accuracy": 41.5, "seconds": 3.82}
+2026-12-20T14:21:36+08:00 评测 {"stage": "ties_t12", "split": "test", "task": "t11", "correct": 52, "total": 200, "accuracy": 26.0, "seconds": 4.2}
+2026-12-20T14:21:40+08:00 评测 {"stage": "ties_t12", "split": "test", "task": "t12", "correct": 3, "total": 200, "accuracy": 1.5, "seconds": 4.25}
+2026-12-20T14:21:46+08:00 评测 {"stage": "ties_t12", "split": "probe", "task": "t3", "correct": 82, "total": 200, "accuracy": 41.0, "seconds": 5.7}
+2026-12-20T14:21:51+08:00 评测 {"stage": "ties_t12", "split": "probe", "task": "t4", "correct": 70, "total": 200, "accuracy": 35.0, "seconds": 5.08}
+2026-12-20T14:21:55+08:00 评测 {"stage": "ties_t12", "split": "probe", "task": "t5", "correct": 100, "total": 200, "accuracy": 50.0, "seconds": 3.96}
+2026-12-20T14:22:01+08:00 评测 {"stage": "ties_t12", "split": "probe", "task": "t6", "correct": 0, "total": 200, "accuracy": 0.0, "seconds": 5.55}
+2026-12-20T14:22:06+08:00 评测 {"stage": "ties_t12", "split": "probe", "task": "t7", "correct": 58, "total": 200, "accuracy": 29.0, "seconds": 5.1}
+2026-12-20T14:22:11+08:00 评测 {"stage": "ties_t12", "split": "probe", "task": "t8", "correct": 5, "total": 200, "accuracy": 2.5, "seconds": 5.34}
+2026-12-20T14:22:15+08:00 评测 {"stage": "ties_t12", "split": "probe", "task": "t9", "correct": 1, "total": 200, "accuracy": 0.5, "seconds": 3.66}
+2026-12-20T14:22:18+08:00 评测 {"stage": "ties_t12", "split": "probe", "task": "t10", "correct": 10, "total": 200, "accuracy": 5.0, "seconds": 3.63}
+2026-12-20T14:22:22+08:00 评测 {"stage": "ties_t12", "split": "probe", "task": "t11", "correct": 84, "total": 200, "accuracy": 42.0, "seconds": 4.14}
+2026-12-20T14:22:27+08:00 评测 {"stage": "ties_t12", "split": "probe", "task": "t12", "correct": 2, "total": 200, "accuracy": 1.0, "seconds": 4.39}

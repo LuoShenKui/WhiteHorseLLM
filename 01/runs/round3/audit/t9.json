@@ -1,0 +1,17 @@
+{
+  "solo": {
+    "correct": 88.5,
+    "format_ok": 100.0,
+    "content_ok": 88.5
+  },
+  "raw": {
+    "correct": 53.5,
+    "format_ok": 100.0,
+    "content_ok": 53.5
+  },
+  "ties_t9": {
+    "correct": 46.5,
+    "format_ok": 100.0,
+    "content_ok": 46.5
+  }
+}

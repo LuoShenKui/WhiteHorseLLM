@@ -1,0 +1,45 @@
+{
+  "trainable": 720896,
+  "steps": 125,
+  "lr": 5e-05,
+  "seed": 48,
+  "optimizer": "Adam",
+  "history": [
+    {
+      "step": 1,
+      "mean_loss": 0.450949,
+      "seconds": 0.28,
+      "mlx_peak_gb": 2.117
+    },
+    {
+      "step": 25,
+      "mean_loss": 0.507829,
+      "seconds": 6.37,
+      "mlx_peak_gb": 2.335
+    },
+    {
+      "step": 50,
+      "mean_loss": 0.436555,
+      "seconds": 12.66,
+      "mlx_peak_gb": 2.514
+    },
+    {
+      "step": 75,
+      "mean_loss": 0.296385,
+      "seconds": 18.61,
+      "mlx_peak_gb": 2.514
+    },
+    {
+      "step": 100,
+      "mean_loss": 0.287931,
+      "seconds": 25.02,
+      "mlx_peak_gb": 2.514
+    },
+    {
+      "step": 125,
+      "mean_loss": 0.279676,
+      "seconds": 31.17,
+      "mlx_peak_gb": 2.514
+    }
+  ]
+}

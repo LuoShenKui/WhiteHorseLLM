@@ -1,0 +1,87 @@
+{
+  "trainable": 720896,
+  "steps": 300,
+  "lr": 0.0001,
+  "seed": 61,
+  "optimizer": "Adam",
+  "history": [
+    {
+      "step": 1,
+      "mean_loss": 0.229728,
+      "seconds": 0.19,
+      "mlx_peak_gb": 1.749
+    },
+    {
+      "step": 25,
+      "mean_loss": 0.02913,
+      "seconds": 3.95,
+      "mlx_peak_gb": 1.749
+    },
+    {
+      "step": 50,
+      "mean_loss": 0.005231,
+      "seconds": 7.84,
+      "mlx_peak_gb": 1.749
+    },
+    {
+      "step": 75,
+      "mean_loss": 0.002901,
+      "seconds": 11.69,
+      "mlx_peak_gb": 1.749
+    },
+    {
+      "step": 100,
+      "mean_loss": 0.002132,
+      "seconds": 15.52,
+      "mlx_peak_gb": 1.749
+    },
+    {
+      "step": 125,
+      "mean_loss": 0.00052,
+      "seconds": 19.37,
+      "mlx_peak_gb": 1.749
+    },
+    {
+      "step": 150,
+      "mean_loss": 7e-05,
+      "seconds": 23.2,
+      "mlx_peak_gb": 1.749
+    },
+    {
+      "step": 175,
+      "mean_loss": 5.8e-05,
+      "seconds": 26.96,
+      "mlx_peak_gb": 1.749
+    },
+    {
+      "step": 200,
+      "mean_loss": 3.2e-05,
+      "seconds": 30.76,
+      "mlx_peak_gb": 1.749
+    },
+    {
+      "step": 225,
+      "mean_loss": 3.3e-05,
+      "seconds": 34.54,
+      "mlx_peak_gb": 1.749
+    },
+    {
+      "step": 250,
+      "mean_loss": 3.2e-05,
+      "seconds": 38.41,
+      "mlx_peak_gb": 1.749
+    },
+    {
+      "step": 275,
+      "mean_loss": 2.3e-05,
+      "seconds": 42.24,
+      "mlx_peak_gb": 1.749
+    },
+    {
+      "step": 300,
+      "mean_loss": 2.4e-05,
+      "seconds": 46.06,
+      "mlx_peak_gb": 1.749
+    }
+  ]
+}

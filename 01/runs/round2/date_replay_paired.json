@@ -1,0 +1,82 @@
+{
+  "带编号": {
+    "rows": [
+      {
+        "exact": 600,
+        "format": 0,
+        "wrong": 0,
+        "unparsed": 0
+      },
+      {
+        "exact": 565,
+        "format": 2,
+        "wrong": 33,
+        "unparsed": 0
+      },
+      {
+        "exact": 551,
+        "format": 0,
+        "wrong": 49,
+        "unparsed": 0
+      }
+    ],
+    "change": {
+      "lost": 53,
+      "gained": 113,
+      "change_pp": 3.333
+    },
+    "ci": [
+      1.944,
+      4.722
+    ],
+    "benefit": {
+      "lost": 53,
+      "gained": 195,
+      "change_pp": 7.889
+    },
+    "benefit_ci": [
+      6.278,
+      9.5
+    ]
+  },
+  "无编号": {
+    "rows": [
+      {
+        "exact": 600,
+        "format": 0,
+        "wrong": 0,
+        "unparsed": 0
+      },
+      {
+        "exact": 562,
+        "format": 1,
+        "wrong": 37,
+        "unparsed": 0
+      },
+      {
+        "exact": 554,
+        "format": 0,
+        "wrong": 46,
+        "unparsed": 0
+      }
+    ],
+    "change": {
+      "lost": 54,
+      "gained": 153,
+      "change_pp": 5.5
+    },
+    "ci": [
+      4.0,
+      7.0
+    ],
+    "benefit": {
+      "lost": 50,
+      "gained": 219,
+      "change_pp": 9.389
+    },
+    "benefit_ci": [
+      7.778,
+      11.056
+    ]
+  }
+}

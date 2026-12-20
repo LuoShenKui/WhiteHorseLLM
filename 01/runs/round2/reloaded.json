@@ -1,0 +1,11 @@
+{
+  "model": {
+    "parameters": 494032768,
+    "tensors": 290,
+    "topology": "ee97375af8997c74b53412684cfec22e0fb032c8fad81bf8e74eee4cff5dbd7a",
+    "weight_bytes": 988097729,
+    "sha256": "07f1b492bebc3d91abf7f962b4ed681f36edc395ff0d0dcf001667548a5d59b6",
+    "variant": "T3-T5 + date + rehearsal"
+  },
+  "verified": 290
+}

@@ -1,0 +1,301 @@
+{
+  "previous": {
+    "t3": {
+      "ties": {
+        "exact": 101,
+        "format": 75,
+        "wrong": 24,
+        "unparsed": 0
+      },
+      "t6": {
+        "exact": 170,
+        "format": 26,
+        "wrong": 4,
+        "unparsed": 0
+      }
+    },
+    "t4": {
+      "ties": {
+        "exact": 129,
+        "format": 3,
+        "wrong": 68,
+        "unparsed": 0
+      },
+      "t6": {
+        "exact": 108,
+        "format": 20,
+        "wrong": 72,
+        "unparsed": 0
+      }
+    },
+    "t5": {
+      "ties": {
+        "exact": 171,
+        "format": 0,
+        "wrong": 29,
+        "unparsed": 0
+      },
+      "t6": {
+        "exact": 171,
+        "format": 0,
+        "wrong": 29,
+        "unparsed": 0
+      }
+    }
+  },
+  "tagged": {
+    "iso": [
+      {
+        "exact": 600,
+        "format": 0,
+        "wrong": 0,
+        "unparsed": 0
+      },
+      {
+        "exact": 584,
+        "format": 5,
+        "wrong": 11,
+        "unparsed": 0
+      },
+      {
+        "exact": 544,
+        "format": 0,
+        "wrong": 56,
+        "unparsed": 0
+      }
+    ],
+    "before": [
+      {
+        "exact": 600,
+        "format": 0,
+        "wrong": 0,
+        "unparsed": 0
+      },
+      {
+        "exact": 536,
+        "format": 22,
+        "wrong": 42,
+        "unparsed": 0
+      },
+      {
+        "exact": 520,
+        "format": 0,
+        "wrong": 80,
+        "unparsed": 0
+      }
+    ],
+    "after": [
+      {
+        "exact": 597,
+        "format": 0,
+        "wrong": 3,
+        "unparsed": 0
+      },
+      {
+        "exact": 463,
+        "format": 25,
+        "wrong": 112,
+        "unparsed": 0
+      },
+      {
+        "exact": 514,
+        "format": 0,
+        "wrong": 86,
+        "unparsed": 0
+      }
+    ],
+    "retention": 95.833,
+    "retention_ci": [
+      94.783,
+      96.832
+    ],
+    "after_vs_iso": 91.088,
+    "change": {
+      "lost": 101,
+      "gained": 19,
+      "change_pp": -4.556
+    },
+    "change_ci": [
+      -5.722,
+      -3.499
+    ],
+    "changes": [
+      {
+        "lost": 3,
+        "gained": 0,
+        "change_pp": -0.5
+      },
+      {
+        "lost": 87,
+        "gained": 14,
+        "change_pp": -12.167
+      },
+      {
+        "lost": 11,
+        "gained": 5,
+        "change_pp": -1.0
+      }
+    ]
+  },
+  "untagged": {
+    "iso": [
+      {
+        "exact": 600,
+        "format": 0,
+        "wrong": 0,
+        "unparsed": 0
+      },
+      {
+        "exact": 590,
+        "format": 6,
+        "wrong": 4,
+        "unparsed": 0
+      },
+      {
+        "exact": 542,
+        "format": 0,
+        "wrong": 58,
+        "unparsed": 0
+      }
+    ],
+    "before": [
+      {
+        "exact": 600,
+        "format": 0,
+        "wrong": 0,
+        "unparsed": 0
+      },
+      {
+        "exact": 507,
+        "format": 36,
+        "wrong": 57,
+        "unparsed": 0
+      },
+      {
+        "exact": 510,
+        "format": 0,
+        "wrong": 90,
+        "unparsed": 0
+      }
+    ],
+    "after": [
+      {
+        "exact": 600,
+        "format": 0,
+        "wrong": 0,
+        "unparsed": 0
+      },
+      {
+        "exact": 438,
+        "format": 50,
+        "wrong": 112,
+        "unparsed": 0
+      },
+      {
+        "exact": 509,
+        "format": 0,
+        "wrong": 91,
+        "unparsed": 0
+      }
+    ],
+    "retention": 93.36,
+    "retention_ci": [
+      92.101,
+      94.576
+    ],
+    "after_vs_iso": 89.319,
+    "change": {
+      "lost": 91,
+      "gained": 21,
+      "change_pp": -3.889
+    },
+    "change_ci": [
+      -4.944,
+      -2.778
+    ],
+    "changes": [
+      {
+        "lost": 0,
+        "gained": 0,
+        "change_pp": 0.0
+      },
+      {
+        "lost": 83,
+        "gained": 14,
+        "change_pp": -11.5
+      },
+      {
+        "lost": 8,
+        "gained": 7,
+        "change_pp": -0.167
+      }
+    ]
+  },
+  "tag_effect": {
+    "iso": {
+      "lost": 8,
+      "gained": 12,
+      "change_pp": 0.222,
+      "ci": [
+        -0.278,
+        0.722
+      ]
+    },
+    "before": {
+      "lost": 58,
+      "gained": 19,
+      "change_pp": -2.167,
+      "ci": [
+        -3.111,
+        -1.222
+      ]
+    },
+    "after": {
+      "lost": 66,
+      "gained": 39,
+      "change_pp": -1.5,
+      "ci": [
+        -2.611,
+        -0.389
+      ]
+    }
+  },
+  "date": {
+    "base": 10,
+    "before": 53,
+    "solo": 600,
+    "increment": 600,
+    "replica": 600,
+    "after": 600
+  },
+  "valid": {
+    "solo": 100,
+    "increment": 100,
+    "replica": 100
+  },
+  "replay": {
+    "ce": [
+      23,
+      2,
+      200,
+      172,
+      175
+    ],
+    "kl": [
+      23,
+      3,
+      200,
+      173,
+      178
+    ],
+    "kl_minus_ce": {
+      "lost": 12,
+      "gained": 17,
+      "change_pp": 0.5
+    },
+    "ci": [
+      -0.5,
+      1.6
+    ]
+  }
+}

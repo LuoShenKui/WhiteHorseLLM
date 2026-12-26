@@ -6,6 +6,24 @@ WhiteHorseLLM is a continual learning research project named after Gongsun Long�
 
 **Research preview v0.1** covers stages 01–05. WhiteHorse-0.8B v2 builds on Qwen3.5-0.8B for Chinese intent recognition, extraction and tool-use decisions. This repository contains code, reports and scoring records. The full BF16 checkpoint is available on Hugging Face. Production use has not been validated.
 
+## Continual learning experiments and lessons
+
+**Fixed-budget replay improved retention, but rewording still exposed failures.** We assess acquisition, retention and transfer separately. Each verdict applies to the goal in that row. These in-house cases are for reference only.
+
+| Experiment | Direction and method | Observed result | Lesson | Verdict |
+|---|---|---|---|---|
+| [01·1A](research/01-continual-learning/runs/20261220-093522/whr_mve_report.md) | Merge five independent LoRA updates with TIES at fixed model size. | The backbone stayed at 494,032,768 parameters. No adapters were needed at inference. | Check model size and retention independently. | **Passed** |
+| [01·1B](research/01-continual-learning/runs/20261220-093522/whr_mve_report.md) | Target 95% retention of mean isolated performance after merging. | Mean accuracy fell from 61.2% to 42.7%, retaining 69.77%. | Only three tasks passed in isolation. Verify acquisition before attributing losses to merging. | **Failed** |
+| [01·1C](research/01-continual-learning/runs/20261220-093522/whr_mve_report.md) | Learn base conversion after merging and retest five older tasks. | Old scores gained 4.60 points, but the new task reached only 11.5%. | Retention alone cannot establish learning when acquisition fails. | **Failed** |
+| [01·2A](research/01-continual-learning/runs/round2/报告.md) | Switch to a learnable date task without replay. | Dates reached 600/600. Tagged coordinate accuracy fell from 89.33% to 77.17%. | Inspect each old task for losses hidden by the mean. | **Partial progress** |
+| [01·2B](research/01-continual-learning/runs/round2/报告.md) | Compare ground-truth replay with added KL distillation using the same checkpoint, 250 cases and 125 steps. | KL added 0.50 points with a 95% interval of −0.5 to +1.6. | We kept ground-truth replay because the extra gain was uncertain. | **Inconclusive** |
+| [01·3A](research/01-continual-learning/runs/round3/报告.md) | Replace 20% of date examples with replay while holding both runs at 300 steps. | Both reached 100% on dates. Old exact matches rose from 87.44% to 93.39%. | The benefit persisted without the extra 75 steps. | **Progress** |
+| [01·3B](research/01-continual-learning/runs/round3/报告.md) | Learn ten tasks, replaying 120 old examples twice per update. Compare against isolation, merging and replay. | Original-prompt content scores were 92.10% vs 62.15%. Replay lost 3.06 points from initial acquisition at task ten. | Keep the fixed pool. One alert cannot establish its limit, and the pipelines differed in several ways. | **Progress** |
+| [01·3C](research/01-continual-learning/docs/第三轮结论.md) | Rephrase instructions on 2,000 cases while keeping inputs and answers fixed. | Replay fell from 92.10% to 32.55% on content. Paired balance problems fell from 69% to 0% with both directions correct. | Include unfamiliar wording and opposing rules in retention tests. | **Failed** |
+| [05 Follow-up](evaluation/05.md) | Continue v1 with 5,000 new examples and 2,500 replay examples. Retest matched cases. | Tool-response synthesis rose from 27/120 to 113/120. Unwanted call markers rose from 0/100 to 4/100. | Track critical behaviors separately. Without a control trained only on new data, the effect of replay remains unclear. | **Partial progress** |
+
+Stage 01 used Qwen2.5-0.5B and stage 05 used Qwen3.5-0.8B. Interpret them separately. **Open questions** include whether dynamic expansion can reduce forgetting and whether a model can decide when to revise obsolete rules.
+
 ## A regression worth checking
 
 Consider “Don’t cancel it yet. I only want to know whether I’d get a refund.” The order should remain intact. On 100 cancellation, prohibition and correction cases, v1 emitted no tool-call markers. v2 emitted four. Applications need independent authorization and confirmation checks.

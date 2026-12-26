@@ -21,8 +21,15 @@ WhiteHorseLLM is a continual learning research project named after Gongsun Long�
 | [01·3B](research/01-continual-learning/runs/round3/报告.md) | Learn ten tasks, replaying 120 old examples twice per update. Compare against isolation, merging and replay. | Original-prompt content scores were 92.10% vs 62.15%. Replay lost 3.06 points from initial acquisition at task ten. | Keep the fixed pool. One alert cannot establish its limit, and the pipelines differed in several ways. | **Progress** |
 | [01·3C](research/01-continual-learning/docs/第三轮结论.md) | Rephrase instructions on 2,000 cases while keeping inputs and answers fixed. | Replay fell from 92.10% to 32.55% on content. Paired balance problems fell from 69% to 0% with both directions correct. | Include unfamiliar wording and opposing rules in retention tests. | **Failed** |
 | [05 Follow-up](evaluation/05.md) | Continue v1 with 5,000 new examples and 2,500 replay examples. Retest matched cases. | Tool-response synthesis rose from 27/120 to 113/120. Unwanted call markers rose from 0/100 to 4/100. | Track critical behaviors separately. Without a control trained only on new data, the effect of replay remains unclear. | **Partial progress** |
+| [07-A](research/07-learned-updates/) | Train a small network F to update weights. | 75.52% after reversal vs 75.00% for SGD. XOR scored 49.71%. | Transfer was limited to similar rules. | **Partial progress** |
+| [07-B](research/07-learned-updates/) | Compare occasional noise with real change. | On the same disputed cases, F corrected 71.45% under change and wrongly altered 26.12% under noise. | Count both repairs and damage. | **Partial progress** |
+| [07-C](research/07-learned-updates/) | Clear temporary memory at random in training. | The extra loss after a reset fell from 2.04 to 0.10 points. | Keep the readout weights. | **Progress** |
+| [07-D](research/07-learned-updates/) | Learn four tasks and reverse one. | With overlapping features, the loss on the other three grew from 0.66 to 7.76 points. | Shared features exposed interference. | **Failed** |
+| [07-E](research/07-learned-updates/) | Delay one assessment. | The revised task gained 29.82 points. The four-task mean gained only 0.87. | Other tasks absorbed the loss. | **Failed overall** |
 
-Stage 01 used Qwen2.5-0.5B and stage 05 used Qwen3.5-0.8B. Interpret them separately. **Open questions** include whether dynamic expansion can reduce forgetting and whether a model can decide when to revise obsolete rules.
+[07-A to 07-E report in Chinese](research/07-learned-updates/) · [PDF](research/07-learned-updates/docs/WhiteHorse-07-report.pdf) · [Results](research/07-learned-updates/results.csv)
+
+Stage 07 used small networks in a separate study. We paused this approach after the four-task mean fell short of SGD. The next question is whether the model overwrote an old rule or temporarily lost access to it.
 
 ## A regression worth checking
 

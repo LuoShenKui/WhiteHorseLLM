@@ -1,0 +1,5 @@
+# Observed direct dependencies for stages 04 and 05, Apple Silicon, Python 3.11
+mlx==0.32.2
+mlx-lm==0.32.2
+numpy==2.4.6
+transformers==5.27.1

@@ -1,0 +1,9 @@
+WhiteHorseLLM / 白马模型
+The Apache License 2.0 applies to original project code. Third-party works
+retain their respective licenses. No rights to upstream models, external
+datasets, or third-party trademarks are granted by this notice.
+
+Stages 03–05 use Qwen/Qwen3.5-0.8B and/or Qwen/Qwen3.5-2B.
+Training uses Apple's MLX and MLX-LM. Stage 04 draws on OpenCSG's
+Fineweb-Edu-Chinese-V2.2. See docs/TRAINING.md for provenance.
+No base weights, fine-tuned weights, adapters or external QA shard are included.

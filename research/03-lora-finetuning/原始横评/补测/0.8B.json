@@ -1,0 +1,1 @@
+{"model": "Qwen/Qwen3.5-0.8B", "rev": "2fc06364715b967f1860aea9cf38778875588b17", "sha256": "d01a49a6bcb171875bba1d1a88152837853b6f24fcd012a8c977a4fe66a9ed44", "load_s": 1.571538916992722, "seconds": 69.39263474999461, "peak_GB": 2.907632214, "versions": {"mlx": "0.32.2", "mlx-lm": "0.32.2", "transformers": "5.27.1"}}

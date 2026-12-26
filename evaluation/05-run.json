@@ -1,0 +1,1 @@
+{"stage": 2, "base": "d50936c03c9751806cffd45d2b74605dbc54f23a6edd33ee484ab71714c754f7", "train": "c18a6e016b9341676618a7c937bccb36ae4225075b5cd999a9808753696fb733", "steps": 3255, "step": 3255, "seen": 7500, "params": 752393024, "seed": 521, "peak_lr": 1.5e-06}

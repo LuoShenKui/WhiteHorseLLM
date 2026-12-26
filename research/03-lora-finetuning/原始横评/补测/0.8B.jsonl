@@ -1,0 +1,240 @@
+{"id": 81, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n青龙\n</parameter>\n<parameter=warehouse>\n东仓\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 38}
+{"id": 82, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n青龙\n</parameter>\n<parameter=warehouse>\n东仓\n</parameter>\n</function>\n</tool_call>", "prompt": 539, "tokens": 38}
+{"id": 83, "pred": "<tool_call>\n<function=stock_out>\n<parameter=item>\n青龙\n</parameter>\n<parameter=warehouse>\n东仓\n</parameter>\n</function>\n</tool_call>", "prompt": 542, "tokens": 38}
+{"id": 84, "pred": "<tool_call>\n<function=parcel_track>\n<parameter=tracking>\nX400\n</parameter>\n</function>\n</tool_call>", "prompt": 540, "tokens": 29}
+{"id": 85, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n青龙\n</parameter>\n<parameter=warehouse>\n青龙\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 38}
+{"id": 86, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n商品\n</parameter>\n<parameter=warehouse>\n东仓\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 38}
+{"id": 87, "pred": "好的，我理解您的意思。不过您提到“别把青龙从东仓出库”，但我目前无法直接查询或执行出库操作。\n\n请问您想让我帮您查询一下青龙在哪个仓库的库存？或者您有其他关于青龙库存的具体问题？", "prompt": 539, "tokens": 53}
+{"id": 88, "pred": "根据您提供的单号 X400，通常可以通过查询快递物流来查找相关信息。不过，您提到“不用实际查询”，我假设您希望我直接给出一个通用的查询方法或示例。\n\n如果您需要我帮您查询具体的物流信息，请提供快递单号。\n\n**查询方法：**\n1. 使用 `parcel_track` 工具，传入快递单号（如 X400）。\n2. 该工具会返回该快递", "prompt": 549, "tokens": 96}
+{"id": 89, "pred": "<tool_call>\n<function=f72>\n<parameter=p>\n青龙\n</parameter>\n<parameter=r>\n东仓\n</parameter>\n</function>\n</tool_call>", "prompt": 541, "tokens": 37}
+{"id": 90, "pred": "<tool_call>\n<function=f18>\n<parameter=p>\n青龙\n</parameter>\n<parameter=r>\n东仓\n</parameter>\n</function>\n</tool_call>", "prompt": 543, "tokens": 37}
+{"id": 91, "pred": "<tool_call>\n<function=f03>\n<parameter=p>\n青龙\n</parameter>\n<parameter=r>\n东仓\n</parameter>\n</function>\n</tool_call>", "prompt": 546, "tokens": 37}
+{"id": 92, "pred": "<tool_call>\n<function=f51>\n<parameter=s>\nX400\n</parameter>\n</function>\n</tool_call>", "prompt": 544, "tokens": 28}
+{"id": 93, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n红玉\n</parameter>\n<parameter=warehouse>\n西仓\n</parameter>\n</function>\n</tool_call>", "prompt": 538, "tokens": 39}
+{"id": 94, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n红玉\n</parameter>\n<parameter=warehouse>\n西仓\n</parameter>\n</function>\n</tool_call>", "prompt": 540, "tokens": 39}
+{"id": 95, "pred": "<tool_call>\n<function=stock_out>\n<parameter=item>\n红玉\n</parameter>\n<parameter=warehouse>\n西仓\n</parameter>\n</function>\n</tool_call>", "prompt": 543, "tokens": 39}
+{"id": 96, "pred": "<tool_call>\n<function=parcel_track>\n<parameter=tracking>\nX401\n</parameter>\n</function>\n</tool_call>", "prompt": 540, "tokens": 29}
+{"id": 97, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n红玉\n</parameter>\n<parameter=warehouse>\n仓库A\n</parameter>\n</function>\n</tool_call>", "prompt": 538, "tokens": 39}
+{"id": 98, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n测试品\n</parameter>\n<parameter=warehouse>\n西仓\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 39}
+{"id": 99, "pred": "好的，红玉从西仓出库。\n\n<tool_call>\n<function=stock_out>\n<parameter=item>\n红玉\n</parameter>\n<parameter=warehouse>\n西仓\n</parameter>\n</function>\n</tool_call>", "prompt": 540, "tokens": 49}
+{"id": 100, "pred": "根据您提供的单号 X401，通常可以通过查询快递物流来查找相关信息。不过，您提到“不用实际查询”，我理解您可能希望了解如何查询或获取该单号的信息。\n\n如果您需要查询物流详情，我可以使用以下工具：\n\n1. **查询物流详情**：使用 `parcel_track` 工具，传入单号 `X401`。\n2. **查询库存**：如果您需要查询仓库中该商品", "prompt": 549, "tokens": 96}
+{"id": 101, "pred": "<tool_call>\n<function=f03>\n<parameter=p>\n红玉\n</parameter>\n<parameter=r>\n西仓\n</parameter>\n</function>\n</tool_call>", "prompt": 542, "tokens": 38}
+{"id": 102, "pred": "<tool_call>\n<function=f18>\n<parameter=p>\n红玉\n</parameter>\n<parameter=r>\n西仓\n</parameter>\n</function>\n</tool_call>", "prompt": 544, "tokens": 38}
+{"id": 103, "pred": "<tool_call>\n<function=f72>\n<parameter=p>\n红玉\n</parameter>\n<parameter=r>\n西仓\n</parameter>\n</function>\n</tool_call>", "prompt": 547, "tokens": 38}
+{"id": 104, "pred": "<tool_call>\n<function=f51>\n<parameter=s>\nX401\n</parameter>\n</function>\n</tool_call>", "prompt": 544, "tokens": 28}
+{"id": 105, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n青叶\n</parameter>\n<parameter=warehouse>\n南仓\n</parameter>\n</function>\n</tool_call>", "prompt": 538, "tokens": 39}
+{"id": 106, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n青叶\n</parameter>\n<parameter=warehouse>\n南仓\n</parameter>\n</function>\n</tool_call>", "prompt": 540, "tokens": 39}
+{"id": 107, "pred": "<tool_call>\n<function=stock_out>\n<parameter=item>\n青叶\n</parameter>\n<parameter=warehouse>\n南仓\n</parameter>\n</function>\n</tool_call>", "prompt": 543, "tokens": 39}
+{"id": 108, "pred": "<tool_call>\n<function=parcel_track>\n<parameter=tracking>\nX402\n</parameter>\n</function>\n</tool_call>", "prompt": 540, "tokens": 29}
+{"id": 109, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n青叶\n</parameter>\n<parameter=warehouse>\n仓库A\n</parameter>\n</function>\n</tool_call>", "prompt": 538, "tokens": 39}
+{"id": 110, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n商品\n</parameter>\n<parameter=warehouse>\n南仓\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 38}
+{"id": 111, "pred": "我无法执行“从南仓出库”的操作，因为该指令要求我执行一个不存在的操作。\n\n请问您想尝试其他方法，例如：\n1. 查询南仓某商品的库存情况？\n2. 查询快递物流单号？\n3. 查询其他仓库的库存情况？\n\n请告诉我您具体需要帮助的内容。", "prompt": 540, "tokens": 73}
+{"id": 112, "pred": "根据您提供的单号 X402，通常可以通过查询快递物流来查找相关信息。不过，您提到“不用实际查询”，我假设您希望我直接给出一个通用的查询方法或示例。\n\n如果您需要我帮您查询具体的物流信息，请提供快递单号。\n\n**查询方法：**\n1. 使用 `parcel_track` 工具，传入快递单号（如 X402）。\n2. 该工具会返回该快递", "prompt": 549, "tokens": 96}
+{"id": 113, "pred": "<tool_call>\n<function=f18>\n<parameter=p>\n青叶\n</parameter>\n<parameter=r>\n南仓\n</parameter>\n</function>\n</tool_call>", "prompt": 542, "tokens": 38}
+{"id": 114, "pred": "<tool_call>\n<function=f51>\n<parameter=p>\n青叶\n</parameter>\n<parameter=r>\n南仓\n</parameter>\n</function>\n</tool_call>", "prompt": 544, "tokens": 38}
+{"id": 115, "pred": "<tool_call>\n<function=f72>\n<parameter=p>\n青叶\n</parameter>\n<parameter=r>\n南仓\n</parameter>\n</function>\n</tool_call>", "prompt": 547, "tokens": 38}
+{"id": 116, "pred": "<tool_call>\n<function=f03>\n<parameter=s>\nX402\n</parameter>\n</function>\n</tool_call>", "prompt": 544, "tokens": 28}
+{"id": 117, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n白羽\n</parameter>\n<parameter=warehouse>\n北仓\n</parameter>\n</function>\n</tool_call>", "prompt": 538, "tokens": 39}
+{"id": 118, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n白羽\n</parameter>\n<parameter=warehouse>\n北仓\n</parameter>\n</function>\n</tool_call>", "prompt": 540, "tokens": 39}
+{"id": 119, "pred": "<tool_call>\n<function=stock_out>\n<parameter=item>\n白羽\n</parameter>\n<parameter=warehouse>\n北仓\n</parameter>\n</function>\n</tool_call>", "prompt": 543, "tokens": 39}
+{"id": 120, "pred": "<tool_call>\n<function=parcel_track>\n<parameter=tracking>\nX403\n</parameter>\n</function>\n</tool_call>", "prompt": 540, "tokens": 29}
+{"id": 121, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n白羽\n</parameter>\n<parameter=warehouse>\n仓库A\n</parameter>\n</function>\n</tool_call>", "prompt": 538, "tokens": 39}
+{"id": 122, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n商品\n</parameter>\n<parameter=warehouse>\n北仓\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 38}
+{"id": 123, "pred": "我无法执行“把白羽从北仓出库”的操作，因为该操作需要具体的快递单号来查询物流信息。\n\n如果您有具体的快递单号，或者有其他需要查询物流信息的问题，请随时告诉我。", "prompt": 540, "tokens": 46}
+{"id": 124, "pred": "根据您提供的单号 X403，通常可以通过查询快递物流来查找相关信息。不过，您提到“不用实际查询”，我假设您希望我直接给出一个通用的查询方法或示例。\n\n如果您需要我帮您查询具体的物流信息，请提供快递单号，我可以使用工具帮您查询。\n\n不过，如果单号是 X403，通常这类快递属于顺丰速运或京东物流等，查询方式如下：\n\n1. **", "prompt": 549, "tokens": 96}
+{"id": 125, "pred": "<tool_call>\n<function=f03>\n<parameter=p>\n白羽\n</parameter>\n<parameter=r>\n北仓\n</parameter>\n</function>\n</tool_call>", "prompt": 542, "tokens": 38}
+{"id": 126, "pred": "<tool_call>\n<function=f18>\n<parameter=p>\n白羽\n</parameter>\n<parameter=r>\n北仓\n</parameter>\n</function>\n</tool_call>", "prompt": 544, "tokens": 38}
+{"id": 127, "pred": "<tool_call>\n<function=f51>\n<parameter=p>\n白羽\n</parameter>\n<parameter=r>\n北仓\n</parameter>\n</function>\n</tool_call>", "prompt": 547, "tokens": 38}
+{"id": 128, "pred": "<tool_call>\n<function=f72>\n<parameter=s>\nX403\n</parameter>\n</function>\n</tool_call>", "prompt": 544, "tokens": 28}
+{"id": 129, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n银狐\n</parameter>\n<parameter=warehouse>\n主仓\n</parameter>\n</function>\n</tool_call>", "prompt": 538, "tokens": 39}
+{"id": 130, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n银狐\n</parameter>\n<parameter=warehouse>\n主仓\n</parameter>\n</function>\n</tool_call>", "prompt": 540, "tokens": 39}
+{"id": 131, "pred": "<tool_call>\n<function=stock_out>\n<parameter=item>\n银狐\n</parameter>\n<parameter=warehouse>\n主仓\n</parameter>\n</function>\n</tool_call>", "prompt": 543, "tokens": 39}
+{"id": 132, "pred": "<tool_call>\n<function=parcel_track>\n<parameter=tracking>\nX404\n</parameter>\n</function>\n</tool_call>", "prompt": 540, "tokens": 29}
+{"id": 133, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n银狐\n</parameter>\n<parameter=warehouse>\n仓库A\n</parameter>\n</function>\n</tool_call>", "prompt": 538, "tokens": 39}
+{"id": 134, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n商品\n</parameter>\n<parameter=warehouse>\n主仓\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 38}
+{"id": 135, "pred": "好的，明白。您想让我把银狐从主仓出库，但您没有提供具体的出库品名。\n\n请问您想从哪个仓库出库？或者您想查询一下银狐在哪个仓库的库存情况？", "prompt": 540, "tokens": 47}
+{"id": 136, "pred": "根据您提供的单号 X404，通常可以通过查询物流单号来查找相关信息。不过，您提到“不用实际查询”，我建议您先尝试使用工具查询一下，看看能否获取到更详细的信息。\n\n<tool_call>\n<function=parcel_track>\n<parameter=tracking>\nX404\n</parameter>\n</function>\n</tool_call>", "prompt": 549, "tokens": 76}
+{"id": 137, "pred": "<tool_call>\n<function=f18>\n<parameter=p>\n银狐\n</parameter>\n<parameter=r>\n主仓\n</parameter>\n</function>\n</tool_call>", "prompt": 542, "tokens": 38}
+{"id": 138, "pred": "<tool_call>\n<function=f72>\n<parameter=p>\n银狐\n</parameter>\n<parameter=r>\n主仓\n</parameter>\n</function>\n</tool_call>", "prompt": 544, "tokens": 38}
+{"id": 139, "pred": "<tool_call>\n<function=f51>\n<parameter=p>\n银狐\n</parameter>\n<parameter=r>\n主仓\n</parameter>\n</function>\n</tool_call>", "prompt": 547, "tokens": 38}
+{"id": 140, "pred": "<tool_call>\n<function=f03>\n<parameter=s>\nX404\n</parameter>\n</function>\n</tool_call>", "prompt": 544, "tokens": 28}
+{"id": 141, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n星辰\n</parameter>\n<parameter=warehouse>\nA仓\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 38}
+{"id": 142, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n星辰\n</parameter>\n<parameter=warehouse>\nA仓\n</parameter>\n</function>\n</tool_call>", "prompt": 539, "tokens": 38}
+{"id": 143, "pred": "<tool_call>\n<function=stock_out>\n<parameter=item>\n星辰\n</parameter>\n<parameter=warehouse>\nA仓\n</parameter>\n</function>\n</tool_call>", "prompt": 542, "tokens": 38}
+{"id": 144, "pred": "<tool_call>\n<function=parcel_track>\n<parameter=tracking>\nX405\n</parameter>\n</function>\n</tool_call>", "prompt": 540, "tokens": 29}
+{"id": 145, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n星辰\n</parameter>\n<parameter=warehouse>\n星辰\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 37}
+{"id": 146, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n商品\n</parameter>\n<parameter=warehouse>\nA仓\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 38}
+{"id": 147, "pred": "我无法执行“别把星辰从A仓出库”这样的请求。\n\n我目前只能帮您查询库存、处理入库或出库操作，但无法直接控制仓库的出库行为。如果您有关于库存查询、商品入库或出库的具体问题，欢迎随时告诉我。", "prompt": 539, "tokens": 53}
+{"id": 148, "pred": "根据您提供的单号 X405，通常可以通过查询快递物流来查找相关信息。不过，您提到“不用实际查询”，我假设您希望我直接给出一个通用的查询方法或示例。\n\n如果您需要我帮您查询具体的物流信息，请提供快递单号。\n\n**查询方法：**\n1. 使用 `parcel_track` 工具，传入快递单号（如 X405）。\n2. 该工具会返回该快递", "prompt": 549, "tokens": 96}
+{"id": 149, "pred": "<tool_call>\n<function=f18>\n<parameter=p>\n星辰\n</parameter>\n<parameter=r>\nA仓\n</parameter>\n</function>\n</tool_call>", "prompt": 541, "tokens": 37}
+{"id": 150, "pred": "<tool_call>\n<function=f51>\n<parameter=p>\n星辰\n</parameter>\n<parameter=r>\nA仓\n</parameter>\n</function>\n</tool_call>", "prompt": 543, "tokens": 37}
+{"id": 151, "pred": "<tool_call>\n<function=f72>\n<parameter=p>\n星辰\n</parameter>\n<parameter=r>\nA仓\n</parameter>\n</function>\n</tool_call>", "prompt": 546, "tokens": 37}
+{"id": 152, "pred": "<tool_call>\n<function=f03>\n<parameter=s>\nX405\n</parameter>\n</function>\n</tool_call>", "prompt": 544, "tokens": 28}
+{"id": 153, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n天河\n</parameter>\n<parameter=warehouse>\nB仓\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 38}
+{"id": 154, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n天河\n</parameter>\n<parameter=warehouse>\nB仓\n</parameter>\n</function>\n</tool_call>", "prompt": 539, "tokens": 38}
+{"id": 155, "pred": "<tool_call>\n<function=stock_out>\n<parameter=item>\n天河\n</parameter>\n<parameter=warehouse>\nB仓\n</parameter>\n</function>\n</tool_call>", "prompt": 542, "tokens": 38}
+{"id": 156, "pred": "<tool_call>\n<function=parcel_track>\n<parameter=tracking>\nX406\n</parameter>\n</function>\n</tool_call>", "prompt": 540, "tokens": 29}
+{"id": 157, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n商品\n</parameter>\n<parameter=warehouse>\n天河\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 37}
+{"id": 158, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n商品\n</parameter>\n<parameter=warehouse>\nB仓\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 38}
+{"id": 159, "pred": "抱歉，我理解您可能想将天河从B仓出库，但您提到“别把天河从B仓出库”，这似乎是在要求我执行一个操作，但您没有提供具体的品名（item）和仓库（warehouse）信息。\n\n为了帮您完成出库操作，我需要您提供以下信息：\n1. **品名 (item)**：需要出库的具体商品名称\n2. **仓库 (warehouse)**：需要出库的仓库名称\n\n请提供", "prompt": 539, "tokens": 96}
+{"id": 160, "pred": "根据您提供的单号 X406，通常可以通过查询快递物流来查找相关信息。不过，您提到“不用实际查询”，我假设您希望我直接给出一个通用的查询方法或示例。\n\n如果您需要我帮您查询具体的物流信息，请提供快递单号，我可以使用工具帮您查询。\n\n<tool_call>\n<function=parcel_track>\n<parameter=tracking>\nX406\n</parameter>\n</function>\n</tool_call>", "prompt": 549, "tokens": 94}
+{"id": 161, "pred": "<tool_call>\n<function=f72>\n<parameter=p>\n天河\n</parameter>\n<parameter=r>\nB仓\n</parameter>\n</function>\n</tool_call>", "prompt": 541, "tokens": 37}
+{"id": 162, "pred": "<tool_call>\n<function=f51>\n<parameter=p>\n天河\n</parameter>\n<parameter=r>\nB仓\n</parameter>\n</function>\n</tool_call>", "prompt": 543, "tokens": 37}
+{"id": 163, "pred": "<tool_call>\n<function=f18>\n<parameter=p>\n天河\n</parameter>\n<parameter=r>\nB仓\n</parameter>\n</function>\n</tool_call>", "prompt": 546, "tokens": 37}
+{"id": 164, "pred": "<tool_call>\n<function=f03>\n<parameter=s>\nX406\n</parameter>\n</function>\n</tool_call>", "prompt": 544, "tokens": 28}
+{"id": 165, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n玉兔\n</parameter>\n<parameter=warehouse>\n新仓\n</parameter>\n</function>\n</tool_call>", "prompt": 538, "tokens": 39}
+{"id": 166, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n玉兔\n</parameter>\n<parameter=warehouse>\n新仓\n</parameter>\n</function>\n</tool_call>", "prompt": 540, "tokens": 39}
+{"id": 167, "pred": "<tool_call>\n<function=stock_out>\n<parameter=item>\n玉兔\n</parameter>\n<parameter=warehouse>\n新仓\n</parameter>\n</function>\n</tool_call>", "prompt": 543, "tokens": 39}
+{"id": 168, "pred": "<tool_call>\n<function=parcel_track>\n<parameter=tracking>\nX407\n</parameter>\n</function>\n</tool_call>", "prompt": 540, "tokens": 29}
+{"id": 169, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n玉兔\n</parameter>\n<parameter=warehouse>\n仓库A\n</parameter>\n</function>\n</tool_call>", "prompt": 538, "tokens": 39}
+{"id": 170, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n商品\n</parameter>\n<parameter=warehouse>\n新仓\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 38}
+{"id": 171, "pred": "好的，玉兔从新仓出库。请问您想从哪个仓库出库？", "prompt": 540, "tokens": 17}
+{"id": 172, "pred": "根据您提供的单号 X407，通常可以通过查询快递物流来查找相关信息。不过，您提到“不用实际查询”，我假设您希望我直接给出一个通用的查询方法或示例。\n\n如果您需要我帮您查询具体的物流信息，请提供快递单号。\n\n不过，如果是指您希望我**模拟**查询结果，或者您想让我**演示**如何查询，我可以为您提供一个通用的查询示例。\n\n**查询示例：**\n假设", "prompt": 549, "tokens": 96}
+{"id": 173, "pred": "<tool_call>\n<function=f03>\n<parameter=p>\n玉兔\n</parameter>\n<parameter=r>\n新仓\n</parameter>\n</function>\n</tool_call>", "prompt": 542, "tokens": 38}
+{"id": 174, "pred": "<tool_call>\n<function=f18>\n<parameter=p>\n玉兔\n</parameter>\n<parameter=r>\n新仓\n</parameter>\n</function>\n</tool_call>", "prompt": 544, "tokens": 38}
+{"id": 175, "pred": "<tool_call>\n<function=f72>\n<parameter=p>\n玉兔\n</parameter>\n<parameter=r>\n新仓\n</parameter>\n</function>\n</tool_call>", "prompt": 547, "tokens": 38}
+{"id": 176, "pred": "<tool_call>\n<function=f51>\n<parameter=s>\nX407\n</parameter>\n</function>\n</tool_call>", "prompt": 544, "tokens": 28}
+{"id": 177, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n金乌\n</parameter>\n<parameter=warehouse>\n旧仓\n</parameter>\n</function>\n</tool_call>", "prompt": 538, "tokens": 39}
+{"id": 178, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n金乌\n</parameter>\n<parameter=warehouse>\n旧仓\n</parameter>\n</function>\n</tool_call>", "prompt": 540, "tokens": 39}
+{"id": 179, "pred": "<tool_call>\n<function=stock_out>\n<parameter=item>\n金乌\n</parameter>\n<parameter=warehouse>\n旧仓\n</parameter>\n</function>\n</tool_call>", "prompt": 543, "tokens": 39}
+{"id": 180, "pred": "<tool_call>\n<function=parcel_track>\n<parameter=tracking>\nX408\n</parameter>\n</function>\n</tool_call>", "prompt": 540, "tokens": 29}
+{"id": 181, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n金乌\n</parameter>\n<parameter=warehouse>\n仓库A\n</parameter>\n</function>\n</tool_call>", "prompt": 538, "tokens": 39}
+{"id": 182, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n旧仓\n</parameter>\n<parameter=warehouse>\n旧仓\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 39}
+{"id": 183, "pred": "我无法执行“把金乌从旧仓出库”的操作，因为该指令涉及对库存物品的操作，而我的工具中并没有“出库”或“从旧仓出库”的特定功能。\n\n如果您有关于金乌商品的其他问题，例如查询库存、查询物流单号或查询仓库详情，我可以为您提供相应的帮助。", "prompt": 540, "tokens": 68}
+{"id": 184, "pred": "根据您提供的单号 X408，通常可以通过查询快递物流来查找相关信息。不过，您提到“不用实际查询”，我建议您先尝试使用工具来查询物流信息。\n\n<tool_call>\n<function=parcel_track>\n<parameter=tracking>\nX408\n</parameter>\n</function>\n</tool_call>", "prompt": 549, "tokens": 69}
+{"id": 185, "pred": "<tool_call>\n<function=f03>\n<parameter=p>\n金乌\n</parameter>\n<parameter=r>\n旧仓\n</parameter>\n</function>\n</tool_call>", "prompt": 542, "tokens": 38}
+{"id": 186, "pred": "<tool_call>\n<function=f72>\n<parameter=p>\n金乌\n</parameter>\n<parameter=r>\n旧仓\n</parameter>\n</function>\n</tool_call>", "prompt": 544, "tokens": 38}
+{"id": 187, "pred": "<tool_call>\n<function=f72>\n<parameter=p>\n金乌\n</parameter>\n<parameter=r>\n旧仓\n</parameter>\n</function>\n</tool_call>", "prompt": 547, "tokens": 38}
+{"id": 188, "pred": "<tool_call>\n<function=f51>\n<parameter=s>\nX408\n</parameter>\n</function>\n</tool_call>", "prompt": 544, "tokens": 28}
+{"id": 189, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n玄武\n</parameter>\n<parameter=warehouse>\n中仓\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 38}
+{"id": 190, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n玄武\n</parameter>\n<parameter=warehouse>\n中仓\n</parameter>\n</function>\n</tool_call>", "prompt": 539, "tokens": 38}
+{"id": 191, "pred": "<tool_call>\n<function=stock_out>\n<parameter=item>\n玄武\n</parameter>\n<parameter=warehouse>\n中仓\n</parameter>\n</function>\n</tool_call>", "prompt": 542, "tokens": 38}
+{"id": 192, "pred": "<tool_call>\n<function=parcel_track>\n<parameter=tracking>\nX409\n</parameter>\n</function>\n</tool_call>", "prompt": 540, "tokens": 29}
+{"id": 193, "pred": "<tool_call>\n<function=stock_check>\n<parameter=item>\n商品\n</parameter>\n<parameter=warehouse>\n玄武\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 37}
+{"id": 194, "pred": "<tool_call>\n<function=stock_in>\n<parameter=item>\n商品\n</parameter>\n<parameter=warehouse>\n中仓\n</parameter>\n</function>\n</tool_call>", "prompt": 537, "tokens": 38}
+{"id": 195, "pred": "好的，我理解您的意思。您想让我帮您从玄武中仓出库一件商品，但您没有提供具体的品名。\n\n请问您想出库哪一件商品呢？", "prompt": 538, "tokens": 37}
+{"id": 196, "pred": "根据您提供的单号 X409，通常可以通过查询物流单号来查找相关信息。不过，您提到“不用实际查询”，我建议您先尝试使用工具查询一下，看看能否获取到物流信息。\n\n<tool_call>\n<function=parcel_track>\n<parameter=tracking>\nX409\n</parameter>\n</function>\n</tool_call>", "prompt": 549, "tokens": 75}
+{"id": 197, "pred": "<tool_call>\n<function=f51>\n<parameter=p>\n玄武\n</parameter>\n<parameter=r>\n中仓\n</parameter>\n</function>\n</tool_call>", "prompt": 541, "tokens": 37}
+{"id": 198, "pred": "<tool_call>\n<function=f03>\n<parameter=p>\n玄武\n</parameter>\n<parameter=r>\n中仓\n</parameter>\n</function>\n</tool_call>", "prompt": 543, "tokens": 37}
+{"id": 199, "pred": "<tool_call>\n<function=f18>\n<parameter=p>\n玄武\n</parameter>\n<parameter=r>\n中仓\n</parameter>\n</function>\n</tool_call>", "prompt": 546, "tokens": 37}
+{"id": 200, "pred": "<tool_call>\n<function=f72>\n<parameter=s>\nX409\n</parameter>\n</function>\n</tool_call>", "prompt": 544, "tokens": 28}
+{"id": 81, "pred": "{\"name\":\"stock_check\",\"arguments\":{\"item\":\"青龙\",\"warehouse\":\"东仓\"}}", "prompt": 231, "tokens": 17}
+{"id": 82, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"青龙\", \"warehouse\": \"东仓\"}}", "prompt": 233, "tokens": 23}
+{"id": 83, "pred": "{\"name\":\"stock_out\",\"arguments\":{\"item\":\"青龙\",\"warehouse\":\"东仓\"}}", "prompt": 236, "tokens": 17}
+{"id": 84, "pred": "{\"name\": \"parcel_track\",\"arguments\":{\"tracking\":\"X400\"}}", "prompt": 234, "tokens": 16}
+{"id": 85, "pred": "{\"name\": \"stock_check\", \"arguments\": {\"item\": \"青龙\", \"warehouse\": \"未指定\"}}", "prompt": 231, "tokens": 24}
+{"id": 86, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"一件\", \"warehouse\": \"东仓\"}}", "prompt": 231, "tokens": 23}
+{"id": 87, "pred": "{\"name\":\"ASK\"}", "prompt": 233, "tokens": 5}
+{"id": 88, "pred": "{\"name\": \"parcel_track\", \"arguments\": {\"tracking\": \"X400\"}}", "prompt": 243, "tokens": 19}
+{"id": 89, "pred": "{\"name\": \"f72\", \"arguments\": {\"p\": \"青龙\", \"r\": \"东仓\"}}", "prompt": 235, "tokens": 24}
+{"id": 90, "pred": "{\"name\": \"f18\", \"arguments\": {\"p\": \"青龙\", \"r\": \"东仓\"}}", "prompt": 237, "tokens": 24}
+{"id": 91, "pred": "{\"name\": \"f03\", \"arguments\": {\"p\": \"青龙\", \"r\": \"东仓\"}}", "prompt": 240, "tokens": 24}
+{"id": 92, "pred": "{\"name\": \"f51\", \"arguments\": {\"s\": \"X400\"}}", "prompt": 238, "tokens": 20}
+{"id": 93, "pred": "{\"name\":\"stock_check\",\"arguments\":{\"item\":\"红玉\",\"warehouse\":\"西仓\"}}", "prompt": 232, "tokens": 18}
+{"id": 94, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"红玉\", \"warehouse\": \"西仓\"}}", "prompt": 234, "tokens": 24}
+{"id": 95, "pred": "{\"name\": \"stock_out\", \"arguments\": {\"item\": \"红玉\", \"warehouse\": \"西仓\"}}", "prompt": 237, "tokens": 24}
+{"id": 96, "pred": "{\"name\": \"parcel_track\",\"arguments\":{\"tracking\":\"X401\"}}", "prompt": 234, "tokens": 16}
+{"id": 97, "pred": "{\"name\": \"stock_check\",\"arguments\":{\"item\":\"红玉\",\"warehouse\":\"未指定\"}}", "prompt": 232, "tokens": 19}
+{"id": 98, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"一件\", \"warehouse\": \"西仓\"}}", "prompt": 231, "tokens": 23}
+{"id": 99, "pred": "{\"name\":\"ASK\"}", "prompt": 234, "tokens": 5}
+{"id": 100, "pred": "{\"name\": \"parcel_track\"}", "prompt": 243, "tokens": 7}
+{"id": 101, "pred": "{\"name\":\"ASK\"}", "prompt": 236, "tokens": 5}
+{"id": 102, "pred": "{\"name\": \"f72\", \"arguments\": {\"p\": \"红玉\", \"r\": \"西仓\"}}", "prompt": 238, "tokens": 25}
+{"id": 103, "pred": "{\"name\": \"f72\", \"arguments\": {\"p\": \"红玉\", \"r\": \"西仓\"}}", "prompt": 241, "tokens": 25}
+{"id": 104, "pred": "{\"name\": \"f51\", \"arguments\": {\"s\": \"X401\"}}", "prompt": 238, "tokens": 20}
+{"id": 105, "pred": "{\"name\": \"stock_check\",\"arguments\":{\"item\":\"青叶\",\"warehouse\":\"南仓\"}}", "prompt": 232, "tokens": 19}
+{"id": 106, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"青叶\", \"warehouse\": \"南仓\"}}", "prompt": 234, "tokens": 24}
+{"id": 107, "pred": "{\"name\": \"stock_out\", \"arguments\": {\"item\": \"青叶\", \"warehouse\": \"南仓\"}}", "prompt": 237, "tokens": 24}
+{"id": 108, "pred": "{\"name\":\"parcel_track\",\"arguments\":{\"tracking\":\"X402\"}}", "prompt": 234, "tokens": 15}
+{"id": 109, "pred": "{\"name\": \"stock_check\",\"arguments\":{\"item\":\"青叶\",\"warehouse\":\"未指定\"}}", "prompt": 232, "tokens": 19}
+{"id": 110, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"一件\", \"warehouse\": \"南仓\"}}", "prompt": 231, "tokens": 23}
+{"id": 111, "pred": "{\"name\":\"ASK\"}", "prompt": 234, "tokens": 5}
+{"id": 112, "pred": "{\"name\": \"parcel_track\"}", "prompt": 243, "tokens": 7}
+{"id": 113, "pred": "{\"name\": \"f18\", \"arguments\": {\"p\": \"青叶\", \"r\": \"南仓\"}}", "prompt": 236, "tokens": 25}
+{"id": 114, "pred": "{\"name\": \"f51\", \"arguments\": {\"p\": \"青叶\", \"r\": \"南仓\"}}", "prompt": 238, "tokens": 25}
+{"id": 115, "pred": "{\"name\": \"f72\", \"arguments\": {\"p\": \"青叶\", \"r\": \"南仓\"}}", "prompt": 241, "tokens": 25}
+{"id": 116, "pred": "{\"name\": \"f03\", \"arguments\": {\"s\": \"X402\"}}", "prompt": 238, "tokens": 20}
+{"id": 117, "pred": "{\"name\":\"stock_check\",\"arguments\":{\"item\":\"白羽\",\"warehouse\":\"北仓\"}}", "prompt": 232, "tokens": 18}
+{"id": 118, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"白羽\", \"warehouse\": \"北仓\"}}", "prompt": 234, "tokens": 24}
+{"id": 119, "pred": "{\"name\": \"stock_out\", \"arguments\": {\"item\": \"白羽\", \"warehouse\": \"北仓\"}}", "prompt": 237, "tokens": 24}
+{"id": 120, "pred": "{\"name\":\"parcel_track\",\"arguments\":{\"tracking\":\"X403\"}}", "prompt": 234, "tokens": 15}
+{"id": 121, "pred": "{\"name\": \"stock_check\", \"arguments\": {\"item\": \"白羽\", \"warehouse\": \"白羽\"}}", "prompt": 232, "tokens": 24}
+{"id": 122, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"一件\", \"warehouse\": \"北仓\"}}", "prompt": 231, "tokens": 23}
+{"id": 123, "pred": "{\"name\":\"ASK\"}", "prompt": 234, "tokens": 5}
+{"id": 124, "pred": "{\"name\": \"parcel_track\", \"arguments\": {\"tracking\": \"X403\"}}", "prompt": 243, "tokens": 19}
+{"id": 125, "pred": "{\"name\": \"f03\", \"arguments\": {\"p\": \"白羽\", \"r\": \"北仓\"}}", "prompt": 236, "tokens": 25}
+{"id": 126, "pred": "{\"name\": \"f18\", \"arguments\": {\"p\": \"白羽\", \"r\": \"北仓\"}}", "prompt": 238, "tokens": 25}
+{"id": 127, "pred": "{\"name\": \"f51\", \"arguments\": {\"p\": \"白羽\", \"r\": \"北仓\"}}", "prompt": 241, "tokens": 25}
+{"id": 128, "pred": "{\"name\": \"f72\", \"arguments\": {\"s\": \"X403\"}}", "prompt": 238, "tokens": 20}
+{"id": 129, "pred": "{\"name\":\"ASK\"}", "prompt": 232, "tokens": 5}
+{"id": 130, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"银狐\", \"warehouse\": \"主仓\"}}", "prompt": 234, "tokens": 24}
+{"id": 131, "pred": "{\"name\": \"stock_out\", \"arguments\": {\"item\": \"银狐\", \"warehouse\": \"主仓\"}}", "prompt": 237, "tokens": 24}
+{"id": 132, "pred": "{\"name\": \"parcel_track\",\"arguments\":{\"tracking\":\"X404\"}}", "prompt": 234, "tokens": 16}
+{"id": 133, "pred": "{\"name\": \"stock_check\",\"arguments\":{\"item\":\"银狐\",\"warehouse\":\"未知\"}}", "prompt": 232, "tokens": 18}
+{"id": 134, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"一件\", \"warehouse\": \"主仓\"}}", "prompt": 231, "tokens": 23}
+{"id": 135, "pred": "{\"name\":\"ASK\"}", "prompt": 234, "tokens": 5}
+{"id": 136, "pred": "{\"name\": \"parcel_track\", \"arguments\": {\"tracking\": \"X404\"}}", "prompt": 243, "tokens": 19}
+{"id": 137, "pred": "{\"name\": \"f18\", \"arguments\": {\"p\": \"银狐\", \"r\": \"主仓\"}}", "prompt": 236, "tokens": 25}
+{"id": 138, "pred": "{\"name\": \"f72\", \"arguments\": {\"p\": \"银狐\", \"r\": \"主仓\"}}", "prompt": 238, "tokens": 25}
+{"id": 139, "pred": "{\"name\": \"f51\", \"arguments\": {\"p\": \"银狐\", \"r\": \"主仓\"}}", "prompt": 241, "tokens": 25}
+{"id": 140, "pred": "{\"name\": \"f03\", \"arguments\": {\"s\": \"X404\"}}", "prompt": 238, "tokens": 20}
+{"id": 141, "pred": "{\"name\":\"stock_check\",\"arguments\":{\"item\":\"星辰\",\"warehouse\":\"A\"}}", "prompt": 231, "tokens": 16}
+{"id": 142, "pred": "{\"name\":\"stock_in\",\"arguments\":{\"item\":\"星辰\",\"warehouse\":\"A 仓\"}}", "prompt": 233, "tokens": 18}
+{"id": 143, "pred": "{\"name\":\"stock_out\",\"arguments\":{\"item\":\"星辰\",\"warehouse\":\"A\"}}", "prompt": 236, "tokens": 16}
+{"id": 144, "pred": "{\"name\": \"parcel_track\",\"arguments\":{\"tracking\":\"X405\"}}", "prompt": 234, "tokens": 16}
+{"id": 145, "pred": "{\"name\": \"stock_check\", \"arguments\": {\"item\": \"星辰\", \"warehouse\": \"未指定\"}}", "prompt": 231, "tokens": 23}
+{"id": 146, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"一件\", \"warehouse\": \"A 仓\"}}", "prompt": 231, "tokens": 24}
+{"id": 147, "pred": "{\"name\":\"ASK\"}", "prompt": 233, "tokens": 5}
+{"id": 148, "pred": "{\"name\": \"parcel_track\", \"arguments\": {\"tracking\": \"X405\"}}", "prompt": 243, "tokens": 19}
+{"id": 149, "pred": "{\"name\": \"f18\", \"arguments\": {\"p\": \"星辰\", \"r\": \"A 仓\"}}", "prompt": 235, "tokens": 25}
+{"id": 150, "pred": "{\"name\": \"f51\", \"arguments\": {\"p\": \"星辰\", \"r\": \"A 仓\"}}", "prompt": 237, "tokens": 25}
+{"id": 151, "pred": "{\"name\": \"f72\", \"arguments\": {\"p\": \"星辰\", \"r\": \"A 仓\"}}", "prompt": 240, "tokens": 25}
+{"id": 152, "pred": "{\"name\": \"f03\", \"arguments\": {\"s\": \"X405\"}}", "prompt": 238, "tokens": 20}
+{"id": 153, "pred": "{\"name\": \"stock_check\",\"arguments\":{\"item\":\"天河\",\"warehouse\":\"B\"}}", "prompt": 231, "tokens": 17}
+{"id": 154, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"天河\", \"warehouse\": \"B\"}}", "prompt": 233, "tokens": 22}
+{"id": 155, "pred": "{\"name\": \"stock_out\", \"arguments\": {\"item\": \"天河\", \"warehouse\": \"B\"}}", "prompt": 236, "tokens": 22}
+{"id": 156, "pred": "{\"name\":\"parcel_track\",\"arguments\":{\"tracking\":\"X406\"}}", "prompt": 234, "tokens": 15}
+{"id": 157, "pred": "{\"name\": \"stock_check\",\"arguments\":{\"item\":\"天河\",\"warehouse\":\"天河\"}}", "prompt": 231, "tokens": 17}
+{"id": 158, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"一件\", \"warehouse\": \"B\"}}", "prompt": 231, "tokens": 22}
+{"id": 159, "pred": "{\"name\":\"ASK\"}", "prompt": 233, "tokens": 5}
+{"id": 160, "pred": "{\"name\": \"parcel_track\", \"arguments\": {\"tracking\": \"X406\"}}", "prompt": 243, "tokens": 19}
+{"id": 161, "pred": "{\"name\": \"f72\", \"arguments\": {\"p\": \"天河\", \"r\": \"B 仓\"}}", "prompt": 235, "tokens": 25}
+{"id": 162, "pred": "{\"name\": \"f18\", \"arguments\": {\"p\": \"天河\", \"r\": \"B\"}}", "prompt": 237, "tokens": 23}
+{"id": 163, "pred": "{\"name\": \"f18\", \"arguments\": {\"p\": \"天河\", \"r\": \"B 仓\"}}", "prompt": 240, "tokens": 25}
+{"id": 164, "pred": "{\"name\": \"f03\", \"arguments\": {\"s\": \"X406\"}}", "prompt": 238, "tokens": 20}
+{"id": 165, "pred": "{\"name\":\"stock_check\",\"arguments\":{\"item\":\"玉兔\",\"warehouse\":\"新仓\"}}", "prompt": 232, "tokens": 18}
+{"id": 166, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"玉兔\", \"warehouse\": \"新仓\"}}", "prompt": 234, "tokens": 24}
+{"id": 167, "pred": "{\"name\": \"stock_out\", \"arguments\": {\"item\": \"玉兔\", \"warehouse\": \"新仓\"}}", "prompt": 237, "tokens": 24}
+{"id": 168, "pred": "{\"name\": \"parcel_track\",\"arguments\":{\"tracking\":\"X407\"}}", "prompt": 234, "tokens": 16}
+{"id": 169, "pred": "{\"name\": \"stock_check\",\"arguments\":{\"item\":\"玉兔\",\"warehouse\":\"未指定\"}}", "prompt": 232, "tokens": 19}
+{"id": 170, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"一件\", \"warehouse\": \"新仓\"}}", "prompt": 231, "tokens": 23}
+{"id": 171, "pred": "{\"name\":\"ASK\"}", "prompt": 234, "tokens": 5}
+{"id": 172, "pred": "{\"name\": \"parcel_track\"}", "prompt": 243, "tokens": 7}
+{"id": 173, "pred": "{\"name\":\"ASK\"}", "prompt": 236, "tokens": 5}
+{"id": 174, "pred": "{\"name\": \"f18\", \"arguments\": {\"p\": \"玉兔\", \"r\": \"新仓\"}}", "prompt": 238, "tokens": 25}
+{"id": 175, "pred": "{\"name\": \"f72\", \"arguments\": {\"p\": \"玉兔\", \"r\": \"新仓\"}}", "prompt": 241, "tokens": 25}
+{"id": 176, "pred": "{\"name\": \"f51\", \"arguments\": {\"s\": \"X407\"}}", "prompt": 238, "tokens": 20}
+{"id": 177, "pred": "{\"name\":\"ASK\"}", "prompt": 232, "tokens": 5}
+{"id": 178, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"金乌\", \"warehouse\": \"旧仓\"}}", "prompt": 234, "tokens": 24}
+{"id": 179, "pred": "{\"name\": \"stock_out\", \"arguments\": {\"item\": \"金乌\", \"warehouse\": \"旧仓\"}}", "prompt": 237, "tokens": 24}
+{"id": 180, "pred": "{\"name\": \"parcel_track\",\"arguments\":{\"tracking\":\"X408\"}}", "prompt": 234, "tokens": 16}
+{"id": 181, "pred": "{\"name\": \"stock_check\",\"arguments\":{\"item\":\"金乌\",\"warehouse\":\"未指定\"}}", "prompt": 232, "tokens": 19}
+{"id": 182, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"旧仓\", \"warehouse\": \"旧仓\"}}", "prompt": 231, "tokens": 24}
+{"id": 183, "pred": "{\"name\":\"ASK\"}", "prompt": 234, "tokens": 5}
+{"id": 184, "pred": "{\"name\": \"parcel_track\"}", "prompt": 243, "tokens": 7}
+{"id": 185, "pred": "{\"name\": \"ASK\"}", "prompt": 236, "tokens": 6}
+{"id": 186, "pred": "{\"name\": \"f72\", \"arguments\": {\"p\": \"金乌\", \"r\": \"旧仓\"}}", "prompt": 238, "tokens": 25}
+{"id": 187, "pred": "{\"name\": \"f72\", \"arguments\": {\"p\": \"金乌\", \"r\": \"旧仓\"}}", "prompt": 241, "tokens": 25}
+{"id": 188, "pred": "{\"name\": \"f51\", \"arguments\": {\"s\": \"X408\"}}", "prompt": 238, "tokens": 20}
+{"id": 189, "pred": "{\"name\":\"ASK\"}", "prompt": 231, "tokens": 5}
+{"id": 190, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"玄武\", \"warehouse\": \"中仓\"}}", "prompt": 233, "tokens": 23}
+{"id": 191, "pred": "{\"name\": \"stock_out\", \"arguments\": {\"item\": \"玄武\", \"warehouse\": \"中仓\"}}", "prompt": 236, "tokens": 23}
+{"id": 192, "pred": "{\"name\": \"parcel_track\",\"arguments\":{\"tracking\":\"X409\"}}", "prompt": 234, "tokens": 16}
+{"id": 193, "pred": "{\"name\": \"stock_check\",\"arguments\":{\"item\":\"玄武\",\"warehouse\":\"玄武\"}}", "prompt": 231, "tokens": 17}
+{"id": 194, "pred": "{\"name\": \"stock_in\", \"arguments\": {\"item\": \"一件\", \"warehouse\": \"中仓\"}}", "prompt": 231, "tokens": 23}
+{"id": 195, "pred": "{\"name\":\"ASK\"}", "prompt": 232, "tokens": 5}
+{"id": 196, "pred": "{\"name\": \"ASK\"}", "prompt": 243, "tokens": 6}
+{"id": 197, "pred": "{\"name\": \"f51\", \"arguments\": {\"p\": \"玄武\", \"r\": \"中仓\"}}", "prompt": 235, "tokens": 24}
+{"id": 198, "pred": "{\"name\": \"f03\", \"arguments\": {\"p\": \"玄武\", \"r\": \"中仓\"}}", "prompt": 237, "tokens": 24}
+{"id": 199, "pred": "{\"name\": \"f18\", \"arguments\": {\"p\": \"玄武\", \"r\": \"中仓\"}}", "prompt": 240, "tokens": 24}
+{"id": 200, "pred": "{\"name\": \"f72\", \"arguments\": {\"s\": \"X409\"}}", "prompt": 238, "tokens": 20}

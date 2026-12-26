@@ -1,0 +1,36 @@
+import random,json,datetime,math
+from tools_data import pool
+def make(split,emit):
+ r=random.Random(210+split)
+ names=list(dict.fromkeys(pool(split)))
+ for i in range(475 if not split else 21):
+  a,b,c=r.sample(names,3)
+  x,y,z=r.sample(range(12,90),3)
+  n,k=r.sample(range(3,12),2)
+  def m(q,v):emit('数学逻辑',q,str(v))
+  m(f'{a}有{x}张卡片，又收到{y}张，送给{b}共{z}张。还剩几张？' if x+y>=z else f'{a}先收到{x}张卡片，又收到{y}张，还差几张才能凑够{z}张？',
+    f'{x} + {y} - {z} = {x+y-z}，还剩{x+y-z}张。' if x+y>=z else f'还差{z} - ({x} + {y}) = {z-x-y}张。')
+  m(f'{x}个人坐车，每辆最多坐{n}人。最少要几辆车？',f'{x}除以{n}，商为{x//n}，余数为{x%n}。'+('还有人没座位，需要再加一辆。' if x%n else '正好坐满。')+f'最少需要{math.ceil(x/n)}辆。')
+  m(f'长方形边长分别为{x}和{y}厘米，求周长与面积。',f'周长为2 × ({x} + {y}) = {2*(x+y)}厘米，面积为{x} × {y} = {x*y}平方厘米。')
+  m(f'把{x}小时{y%60}分钟换算成分钟，直接给出数字。',x*60+y%60)
+  m(f'{a}比{b}高，{b}又比{c}高。三人里谁最矮？',f'{c}最矮。由高到低是{a}、{b}、{c}。')
+  m(f'所有{a}都是{b}，部分{b}是{c}。是否一定存在同时属于{a}和{c}的对象？',f'不一定。属于{c}的那部分{b}可以恰好都在{a}之外。')
+  m(f'所有{a}都是{b}，每个{b}又都属于{c}。某物属于{a}，能否推出它属于{c}？',f'能。它属于{a}，所以属于{b}，进而属于{c}。')
+  m(f'总价{x*y}元，共有{x}件完全同价的商品。买{n}件需要多少钱？',f'单价是{x*y} ÷ {x} = {y}元，所以需要{y} × {n} = {y*n}元。')
+  m(f'{a}和{b}从同一个地方反向出发，匀速分别为每小时{n}千米和{k}千米。{x}分钟后相距多远？结果保留两位小数。',f'每小时相距增加{n+k}千米。经过{x}分钟，距离为({n} + {k}) × {x} ÷ 60 ≈ {(n+k)*x/60:.2f}千米。')
+  m(f'求{x}和{y}的最大公因数。只输出整数。',math.gcd(x,y))
+  def code(q,v):emit('代码与指令',q,str(v))
+  nums=r.sample(range(-60,90),7)
+  code(f'Python 中 print({nums}[{n%3}:{n%3+4}]) 打印什么？仅写输出。',nums[n%3:n%3+4])
+  code(f'只给以下 Python 的输出：\na = {nums}\nprint([v for v in a if v % {n} == 0])',[v for v in nums if v%n==0])
+  code(f'在 Python 中，sum(range({x}, {x+y}, {n})) 等于多少？只写数字。',sum(range(x,x+y,n)))
+  code(f'为 Python 编写函数 filter_{x}_{y}(values)，按原顺序保留大于 {x} 且小于 {x+y} 的数。不修改原列表，只写代码。',f'def filter_{x}_{y}(values):\n    return [v for v in values if {x} < v < {x+y}]')
+  code(f'写一个 Python 函数 shift_{x}_{y}(s)，把字符串前 {x} 个字符搬到末尾。如果不足 {x} 个字符则保持原样。只返回代码。',f'def shift_{x}_{y}(s):\n    return s[{x}:] + s[:{x}]')
+  code(f'只输出这段程序打印的结果：\nd = {{"{a}": {x}, "{b}": {y}}}\nprint(d.get("{c}", {z}))',z)
+  code(f'把{nums}按从大到小排序，返回JSON数组，不要解释。',json.dumps(sorted(nums,reverse=True)))
+  seq=[a,b,c,b,a,c,a]
+  r.shuffle(seq)
+  code('保留第一次出现的顺序去重，用竖线分隔结果：'+'、'.join(seq),'|'.join(dict.fromkeys(seq)))
+  code(f'将以下两条记录输出为CSV，保留表头“姓名,积分”，不要代码围栏。{a}得{x}分，{b}得{y}分。',f'姓名,积分\n{a},{x}\n{b},{y}')
+  date=datetime.date(2001+split*7+i%7,1,1)+datetime.timedelta(days=r.randrange(365))
+  code(f'把{date.year}年{date.month}月{date.day}日改成YYYY-MM-DD，仅输出结果。',date.isoformat())

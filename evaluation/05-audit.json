@@ -1,0 +1,22 @@
+{
+  "test": {
+    "count": 600,
+    "sha256": "b7a5561b24fcde1aacc5fc70f289d1f864e340235bf0de23a2657f9d92ede79b",
+    "tokens_sha256": "c9001fec6ad44c6400e41cf2ba9176a722350d445eea7b7eeafd610c11578429",
+    "total_tokens": 255466,
+    "total_targets": 27812,
+    "max_len": 691,
+    "max_target_len": 100,
+    "avg_len": 425.8
+  },
+  "train": {
+    "count": 7500,
+    "sha256": "4c57f6c414b2f0805cddc5c4ee21f0cf17ea7602ccee8326759371061236ee42",
+    "tokens_sha256": "c18a6e016b9341676618a7c937bccb36ae4225075b5cd999a9808753696fb733",
+    "total_tokens": 2908207,
+    "total_targets": 303087,
+    "max_len": 720,
+    "max_target_len": 446,
+    "avg_len": 387.8
+  }
+}
